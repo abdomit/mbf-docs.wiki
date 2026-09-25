@@ -1,5 +1,3 @@
-- [Diagnostics (Technical) Public Home](Diagnostics-(Technical)-Public-Home)
-- [MBF Documentation](MBF-Documentation)
 - [Home](Home)
 
 
@@ -41,7 +39,7 @@
   - [Tune PLL](Tune-PLL)
   - [Tune PLL Debug](Tune-PLL-Debug)
   - [Legacy OUTWF View](Legacy-OUTWF-View)
-  - [NCO Gain Configuration (old version)](NCO-Gain-Configuration-(old-version))
+  - [NCO Gain Configuration](NCO-Gain-Configuration)
   - [Bunch Source Gain Control](Bunch-Source-Gain-Control)
 
 - [Helper Tools](Helper-Tools)
