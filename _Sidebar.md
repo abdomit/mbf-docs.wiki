@@ -52,6 +52,7 @@
 
 
 - [Help Pages for Multi Bunch Feedback (version 1.3)](Help-Pages-for-Multi-Bunch-Feedback-(version-1.3))
+  - [ADC Setup (version 1.3)](ADC-Setup-(version-1.3))
 
 
 - [Guide to MBF Signal Processing](Guide-to-MBF-Signal-Processing)
