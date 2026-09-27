@@ -11,6 +11,7 @@
 [link](../home)  
 
 [link](./Bringing up MBF)  
+[link](./Bringing-up-MBF)  
 [[./Bringing up MBF]]  
 [[Bringing up MBF]]  
 [[Bringing-up-MBF]]  
