@@ -10,6 +10,7 @@
 
 [link](../home)
 
+[[./Bringing up MBF]]
 [[Bringing up MBF]]
 [[Bringing-up-MBF]]
 [[Bringing up MBF.md]]
