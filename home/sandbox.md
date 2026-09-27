@@ -31,6 +31,12 @@
 [[Bringing up MBF/Setting up EDM.md]]  
 [[Bringing-up-MBF/Setting-up-EDM]]
 
+[[dum]]  
+[[dummydir/dum]]  
+[[./dummydir/dum]]  
+[[/home/dummydir/dum]]  
+[[home/dummydir/dum]]  
+
 Working on Gitlab:  
 [[Toto|home/Bringing up MBF]]  
 [[Yoyo|/home/Bringing up MBF]]  
@@ -40,6 +46,8 @@ Working on Gitlab:
 Working on Github:  
 [link](./Bringing-up-MBF)  
 [[Bringing-up-MBF]]  
+[[Setting up EDM]]  
+[[Setting-up-EDM]]  
 
 ## LaTeX
 
