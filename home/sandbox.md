@@ -20,13 +20,14 @@
 [[home/Bringing up MBF.md]]
 [[home/Bringing-up-MBF.md]]
 
-Working on Gitlab:
-[[Toto|home/Bringing up MBF]]
-
 [[Setting up EDM]]
 [[Setting up EDM]]
 [[Bringing up MBF/Setting up EDM]]
 [[Bringing up MBF/Setting up EDM.md]]
+
+Working on Gitlab:  
+[[Toto|home/Bringing up MBF]]  
+[[Titi|home/Bringing up MBF/Setting up EDM]]
 
 ## LaTeX
 
