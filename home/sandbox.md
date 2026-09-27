@@ -4,6 +4,18 @@
 
 # Sandbox
 
+## Links
+
+[link](../home)
+
+[link](Bringing up MBF)
+[link](Bringing-up-MBF)
+[link](Bringing up MBF.md)
+[link](Bringing-up-MBF.md)
+
+[link](Bringing up MBF/Setting up EDM)
+[link](Bringing up MBF/Setting up EDM.md)
+
 ## LaTeX
 
 ### Inline formula
