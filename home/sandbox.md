@@ -1,3 +1,7 @@
+(Table of Content only works with Gitlab)
+
+[ToC]
+
 # Sandbox
 
 ## LaTeX
@@ -12,7 +16,7 @@ $$
 E = mc^2
 $$
 
-Or like this:
+Or like this (only Github):
 
 \[
 E = mc^2
