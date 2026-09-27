@@ -8,7 +8,7 @@
 
 Regles:
 * ne pas mettre l'extension `.md`
-* ne pas utiliser `[[...]]`
+* ne pas utiliser `[[...]]` (pourquoi ?)
 * ne pas donner deux fois le meme nom de fichier (meme dans des dossiers differents)
 * pas d'espaces et de majuscules dans les noms de fichiers
 
