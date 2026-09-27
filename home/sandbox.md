@@ -25,15 +25,21 @@
 [[home/Bringing-up-MBF.md]]
 
 [[Setting up EDM]]  
-[[Setting up EDM]]  
+[[Setting up EDM.md]]  
+[[Setting-up-EDM]]  
 [[Bringing up MBF/Setting up EDM]]  
-[[Bringing up MBF/Setting up EDM.md]]
+[[Bringing up MBF/Setting up EDM.md]]  
+[[Bringing-up-MBF/Setting-up-EDM]]
 
 Working on Gitlab:  
 [[Toto|home/Bringing up MBF]]  
 [[Yoyo|/home/Bringing up MBF]]  
 [[Titi|home/Bringing up MBF/Setting up EDM]]  
 [Tata](./Bringing up MBF)  
+
+Working on Github:  
+[link](./Bringing-up-MBF)  
+[[Bringing-up-MBF]]  
 
 ## LaTeX
 
