@@ -6,6 +6,12 @@
 
 ## Links
 
+Regles:
+* ne pas mettre l'extension `.md`
+* ne pas utiliser `[[...]]`
+* ne pas donner deux fois le meme nom de fichier (meme dans des dossiers differents)
+* pas d'espaces et de majuscules dans les noms de fichiers
+
 [Google](https://www.google.fr)
 
 [link](../home)  
@@ -31,11 +37,11 @@
 [[Bringing up MBF/Setting up EDM.md]]  
 [[Bringing-up-MBF/Setting-up-EDM]]
 
-[[dum]]  
-[[dummydir/dum]]  
-[[./dummydir/dum]]  
-[[/home/dummydir/dum]]  
-[[home/dummydir/dum]]  
+[dum](dum)  
+[dummydir/dum](dummydir/dum)  
+[./dummydir/dum](./dummydir/dum)  
+[/home/dummydir/dum](/home/dummydir/dum)  
+[home/dummydir/dum](home/dummydir/dum)  
 
 Working on Gitlab:  
 [[Toto|home/Bringing up MBF]]  
