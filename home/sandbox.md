@@ -6,15 +6,19 @@
 
 ## Links
 
+[Google](https://www.google.fr)
+
 [link](../home)
 
-[link](Bringing up MBF)
-[link](Bringing-up-MBF)
-[link](Bringing up MBF.md)
-[link](Bringing-up-MBF.md)
+[[Bringing up MBF]]
+[[Bringing-up-MBF]]
+[[Bringing up MBF.md]]
+[[Bringing-up-MBF.md]]
 
-[link](Bringing up MBF/Setting up EDM)
-[link](Bringing up MBF/Setting up EDM.md)
+[[Setting up EDM]]
+[[Setting up EDM]]
+[[Bringing up MBF/Setting up EDM]]
+[[Bringing up MBF/Setting up EDM.md]]
 
 ## LaTeX
 
