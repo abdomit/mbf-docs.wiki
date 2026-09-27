@@ -5,5 +5,5 @@
 # Sandbox
 
 [Sandbox](../sandbox.md)
-![ADC](./home/dummydir/images/adc.png)
+![ADC](/home/dummydir/images/adc.png)
 
