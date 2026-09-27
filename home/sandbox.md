@@ -22,3 +22,16 @@ Or like this (only Github):
 E = mc^2
 \]
 
+## HTML section
+
+<details>
+<summary>Database configuration</summary>
+
+| Parameter | Value |
+|---|---|
+| Host | localhost |
+| Port | 5432 |
+| Database | mydb |
+
+</details>
+
