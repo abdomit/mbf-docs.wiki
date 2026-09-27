@@ -8,28 +8,29 @@
 
 [Google](https://www.google.fr)
 
-[link](../home)
-[link](./Bringing up MBF)
+[link](../home)  
 
-[[./Bringing up MBF]]
-[[Bringing up MBF]]
-[[Bringing-up-MBF]]
-[[Bringing up MBF.md]]
+[link](./Bringing up MBF)
+[[./Bringing up MBF]]  
+[[Bringing up MBF]]  
+[[Bringing-up-MBF]]  
+[[Bringing up MBF.md]]  
 [[Bringing-up-MBF.md]]
 
-[[home/Bringing up MBF]]
-[[home/Bringing-up-MBF]]
-[[home/Bringing up MBF.md]]
+[[home/Bringing up MBF]]  
+[[home/Bringing-up-MBF]]  
+[[home/Bringing up MBF.md]]  
 [[home/Bringing-up-MBF.md]]
 
-[[Setting up EDM]]
-[[Setting up EDM]]
-[[Bringing up MBF/Setting up EDM]]
+[[Setting up EDM]]  
+[[Setting up EDM]]  
+[[Bringing up MBF/Setting up EDM]]  
 [[Bringing up MBF/Setting up EDM.md]]
 
 Working on Gitlab:  
 [[Toto|home/Bringing up MBF]]  
 [[Titi|home/Bringing up MBF/Setting up EDM]]
+[Tata](./Bringing up MBF)  
 
 ## LaTeX
 
