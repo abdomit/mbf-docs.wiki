@@ -15,6 +15,11 @@
 [[Bringing up MBF.md]]
 [[Bringing-up-MBF.md]]
 
+[[home/Bringing up MBF]]
+[[home/Bringing-up-MBF]]
+[[home/Bringing up MBF.md]]
+[[home/Bringing-up-MBF.md]]
+
 [[Setting up EDM]]
 [[Setting up EDM]]
 [[Bringing up MBF/Setting up EDM]]
