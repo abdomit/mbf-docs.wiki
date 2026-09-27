@@ -10,7 +10,7 @@
 
 [link](../home)  
 
-[link](./Bringing up MBF)
+[link](./Bringing up MBF)  
 [[./Bringing up MBF]]  
 [[Bringing up MBF]]  
 [[Bringing-up-MBF]]  
@@ -29,7 +29,7 @@
 
 Working on Gitlab:  
 [[Toto|home/Bringing up MBF]]  
-[[Titi|home/Bringing up MBF/Setting up EDM]]
+[[Titi|home/Bringing up MBF/Setting up EDM]]  
 [Tata](./Bringing up MBF)  
 
 ## LaTeX
