@@ -35,3 +35,39 @@ E = mc^2
 
 </details>
 
+## Nested table
+
+<table>
+  <thead>
+    <tr>
+      <th>Component</th>
+      <th>Configuration</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Database</td>
+      <td>
+        <table>
+          <thead>
+            <tr>
+              <th>Parameter</th>
+              <th>Value</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Host</td>
+              <td>localhost</td>
+            </tr>
+            <tr>
+              <td>Port</td>
+              <td>5432</td>
+            </tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
