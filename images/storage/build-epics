@@ -1,0 +1,22 @@
+# To build epics base:
+
+sudo zypper install gcc gcc-c++ readline-devel
+
+wget http://www.aps.anl.gov/epics/download/base/baseR3.14.12.4.tar.gz
+make -C base-3.14.12.4
+
+# To build edm
+
+# Add following repo source (or equivalent):
+# http://ftp5.gwdg.de/pub/opensuse/discontinued/distribution/11.1/repo/oss/suse/
+# to install the following packages
+sudo zypper install xorg-x11-Xt-devel openmotif-devel giflib-devel
+
+# Prepare sources:
+#
+wget http://controls.diamond.ac.uk/downloads/other/files/alba_tmbf/extensions.tgz
+tar xzf extensions.tgz
+# Edit extensions/configure/RELEASE and extensions/config/RELEASE and edit to
+# point EPICS_BASE to the absolute path to epics-base as built above.
+
+make -C extensions
