@@ -1,8 +1,8 @@
 # Legacy OUTWF View
 
+![](images/outwf.png)
 
-
-This screen presents the legacy `$(device):$(axis):BUN:$(bank):OUTWF_S` PV.  This PV gathers the five enable waveforms for the five output sources documented on <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/852004/Bunch+Bank+Control>, and allows these five waveforms to be updated with a single waveform update.  The bit assignments are as documented on the screen:
+This screen presents the legacy `$(device):$(axis):BUN:$(bank):OUTWF_S` PV.  This PV gathers the five enable waveforms for the five output sources documented on [Bunch Bank Control](mbf-Bunch-Bank-Control), and allows these five waveforms to be updated with a single waveform update.  The bit assignments are as documented on the screen:
 
 | Bit | Value | Source |
 | --- | --- | --- |
