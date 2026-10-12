@@ -76,11 +76,11 @@ This is a wrapper script for running other helper scripts in a temporary xterm t
 
 ### `epics/opi/scripts/mbf-help`
 
-This script launches Firefox to view the appropriate help page when the help button  on a GUI screen is pressed.
+This script launches Firefox to view the appropriate help page when the help button ![](images/help.png) on a GUI screen is pressed.
 
 ### `sites/DLS/scripts/mbf-setup-tune`
 
-This script is Diamond specific, and is called in response to each of the "Tune" setup buttons at the bottom of the <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/852011/MBF+Overview> page (as configured at Diamond).
+This script is Diamond specific, and is called in response to each of the "Tune" setup buttons at the bottom of the [MBF Overview](mbf-MBF-Overview) page (as configured at Diamond).
 
 ```text
 usage: mbf-setup-tune [-h] [-c CONFIG] [-d] [-m RING_MODE] [-t TUNE] [-n]
