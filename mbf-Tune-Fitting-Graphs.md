@@ -1,10 +1,8 @@
 # Tune Fitting Graphs
 
+![](images/graphs.png)
 
-
-  
-
-This screen shows three views of the tune fit analysed on <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851973/Tune+Fitting+Overview>.  The prefix to all the PVs is described on that page.  Here we see the following graphs:
+This screen shows three views of the tune fit analysed on [Tune Fitting Overview](mbf-Tune-Fitting-Overview).  The prefix to all the PVs is described on that page.  Here we see the following graphs:
 
 | Title | PV | Description |
 | --- | --- | --- |
@@ -15,6 +13,7 @@ This screen shows three views of the tune fit analysed on <https://diamondlights
 | I/Q | `:TUNE:I, :TUNE:Q` | Raw swept spectral data in I/Q format (in blue). |
 |  | `:TUNE:MI, :TUNE:MQ` | Fitted model in I/Q format (in red). |
 
+![](images/residue.png)
 
 Here we see the residue from fitting:
 
