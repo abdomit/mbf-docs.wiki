@@ -7,7 +7,7 @@ For fast access to large amounts of data from the fast memory and detector memor
 
 See [Fast memory readout](home-Matlab-Scripts#fast-memory-readout) for documentation of readout from fast memory using Matlab.
 
-See [Detector readout](#detector-readout) for documentation of readout from detector memory using Matlab.
+See [Detector readout](home-Matlab-Scripts#detector-readout) for documentation of readout from detector memory using Matlab.
 
 See below for the underlying direct socket API.
 
