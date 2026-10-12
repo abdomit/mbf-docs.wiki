@@ -1,6 +1,6 @@
 # Clock Fine Delay Control
 
-
+![](images/delays.png)
 
 Fine delay over DAC output clock and turn clock synchronisation.  All PVs described here are prefixed with `$(device)`.
 
