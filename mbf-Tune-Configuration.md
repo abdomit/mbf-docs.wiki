@@ -1,6 +1,6 @@
 # Tune Configuration
 
-
+![](images/tune_config.png)
 
 Configuration of tune fitting algorithm.  All PVs are prefixed with `$(device):$(axis)`.
 
