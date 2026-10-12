@@ -1,6 +1,6 @@
 # Trigger Configuration
 
-
+![](images/trigger.png)
 
 This screen shows the top level status of the global trigger configuration, divided into four major sections described below.  All PVs are prefixed with `$(device)`.
 
@@ -52,9 +52,9 @@ If it is desirable to trigger multiple targets simultaneously (for example, trig
 
 ## Targets
 
-For each target there is a link to the <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851996/Trigger+Target+Setup> page, together with controls for arming triggers for each target, documented on that page.  The following trigger targets are defined:
+For each target there is a link to the [Trigger Target Setup](mbf-Trigger-Target-Setup) page, together with controls for arming triggers for each target, documented on that page.  The following trigger targets are defined:
 
 | Target | Description |
 | --- | --- |
-| SEQ | When this target fires the corresponding sequencer will start processing, see <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/852002/Sequencer+Setup> for details on the behaviour of the sequencer.  In LMBF mode only the IQ axis sequencer is provided. |
-| MEM | When this target is armed capture to fast memory is started.  Capture will be completed when a trigger is seen.  Refer to <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/852001/Fast+Memory+Capture> for details. |
+| SEQ | When this target fires the corresponding sequencer will start processing, see [Sequencer Setup](mbf-Sequencer-Setup) for details on the behaviour of the sequencer.  In LMBF mode only the IQ axis sequencer is provided. |
+| MEM | When this target is armed capture to fast memory is started.  Capture will be completed when a trigger is seen.  Refer to [Fast Memory Capture](mbf-Fast-Memory-Capture) for details. |
