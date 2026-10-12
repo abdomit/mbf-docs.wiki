@@ -2,9 +2,9 @@
 
 | TMBF FIR Control |
 | --- |
-|  |
+| ![](images/fir_tmbf.png) |
 | LMBF FIR Control |
-|  |
+| ![](images/fir_lmbf.png) |
 
 This screen allows the bunch by bunch filters to be configured.  Normally the shape of the filter is automatically configured from the `:CYCLES_S`, `:LENGTH_S`, `:PHASE_S` settings, but the FIR can be written to `:TAPS_S` instead if `:USEWF_S` is set to "Waveform".
 
@@ -24,4 +24,4 @@ We also have the following controls and indicators.  The gain and decimation PV
 | Decimation | `:FIR:DECIMATION_S` | This control is only available on LMBF and is used to reduce the data rate for the longitudinal samples to a more practical range. |
 | Overflow | `:FIR:OVF` | If the ADC input level is very high (close to full scale) and the FIR has more than 8 taps then it is numerically possible for overflow to occur during FIR processing.  This is independent of overflow that can occur when `:FIR:GAIN_S` is set high.  If this occurs, either reduce the ADC input level (this can be done by adjusting the ADC filter taps), or reduce the bunch by bunch FIR gain by reducing the value of the taps. |
 
-Finally, the FIR waveforms can be viewed and configured by clicking on the <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851980/Bunch+by+Bunch+FIR+Waveform+Control> buttons.
+Finally, the FIR waveforms can be viewed and configured by clicking on the [Bunch by Bunch FIR Waveform Control](mbf-Bunch-by-Bunch-FIR-Waveform-Control) buttons.
