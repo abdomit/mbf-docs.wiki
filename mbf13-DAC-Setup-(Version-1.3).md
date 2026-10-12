@@ -1,6 +1,6 @@
 # DAC Setup \(Version 1\.3\)
 
-
+![](images/dac_13.png)
 
 This screen provides access to all controls for configuring a single channel of DAC output.  The following PVs can be set here (all prefixed with `$(device):$(axis)`):
 
