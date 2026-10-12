@@ -2,6 +2,7 @@
 
 This page shows four graphs showing the bunch-by-bunch min/max, difference, mean, and standard deviation for the selected port and channel.  This screen is available for ADC and DAC on both X/Y or I/Q channels.
 
+![](images/mms.png)
 
 The following graphs are shown on this screen.  Each PV name is prefixed with `$(device):$(axis):$(part)` where `$(part)` is either `ADC` or `DAC` depending on the data source.
 
