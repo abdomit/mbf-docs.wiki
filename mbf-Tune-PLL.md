@@ -1,13 +1,12 @@
 # Tune PLL
 
-  
-
+![](images/tune_pll.png)
 
 This screen is used to manage the Tune Phase Locked Loop functionality.  For this to work the tune PLL NCO must be driven to the bunches to be measured, and the tune PLL detector must be configured to measure the same bunches.  Then once the appropriate phase has been identified as set as the target phase, the frequency of the NCO will be driven to keep the measured phase.
 
 The PVs here are divided into a number of groups.  All PVs are prefixed with `$(device):$(axis)`.
 
-Long waveforms of Tune PLL data can be captured using the [Matlab Tune PLL capture](https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/852009/Matlab+Scripts#MatlabScripts-TunePLLcapture) script.
+Long waveforms of Tune PLL data can be captured using the [Matlab Tune PLL capture](home-Matlab-Scripts#tune-pll-capture) script.
 
 ## NCO
 
@@ -26,7 +25,7 @@ All the PVs in the NCO group directly affect or measure the frequency generated 
 | Freq | `:PLL:NCO:FREQ_S` | When written this will set the PLL NCO to the given frequency.  If feedback is running the offset will briefly be forced to zero. |
 |  | `:PLL:NCO:FREQ` | This reads back the current NCO frequency.  This PV updates at 10Hz. |
 | Offset | `:PLL:NCO:OFFSET` | This is the current PLL offset, updated at 10Hz. |
-| Gain | `:PLL:NCO:GAIN_DB_S` | The NCO signal strength is configured here.   Clicking here links to <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/21791070/NCO+Gain+Configuration>. |
+| Gain | `:PLL:NCO:GAIN_DB_S` | The NCO signal strength is configured here.   Clicking here links to [NCO Gain Configuration](mbf-NCO-Gain-Configuration). |
 |  | `:PLL:NCO:ENABLE_S` | This PV turns the NCO output on or off. |
 | Mean | `:PLL:NCO:MEAN_OFFSET` | This is the mean offset computed over the last full `OFFSETWF` waveform. |
 | Std | `:PLL:NCO:STD_OFFSET` | This is the standard deviation computed over the last full `OFFSETWF` waveform. |
@@ -38,12 +37,12 @@ This group of PVs is used to configure the detector used to measure the response
 
 | Name | PV | Description |
 | --- | --- | --- |
-| Source | `:PLL:DET:SELECT_S` | Used to configure source of data for the detector.  The possible sources are as documented for `:DET:SELECT_S` on <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851997/Detector+Overview>.  For Tune PLL the "ADC no fill" source is recommended. |
+| Source | `:PLL:DET:SELECT_S` | Used to configure source of data for the detector.  The possible sources are as documented for `:DET:SELECT_S` on [Detector Overview](mbf-Detector-Overview).  For Tune PLL the "ADC no fill" source is recommended. |
 | Gain | `:PLL:DET:SCALING_S` | The magnitude of values read out from the detector as reported by `:PLL:FILT:MAG_DB` should be greater than -84dB to avoid loss of resolution in the phase measurement, and cannot be greater than 0dB without generating overflow.  The dynamic range of the detector is much larger, and this gain control allows the readout scaling to be adjusted for best results. |
-| Bunches |  | This links to the <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/852007/Detector+Bunch+Enables> screen where the detector bunches can be configured. |
+| Bunches |  | This links to the [Detector Bunch Enables](mbf-Detector-Bunch-Enables) screen where the detector bunches can be configured. |
 |  | `:PLL:DET:COUNT` | This reports how many bunches are being measured by the detector. |
 | Dwell | `:PLL:DET:DWELL_S` | This configures the number of turns used to measure a single detector value. |
-| Blanking | `:PLL:DET:BLANKING_S` | This can be set to "Ignore", in which case the blanking trigger is ignored, or to "Blanking".  If "Blanking" is selected, then while the blanking trigger (configured in <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851995/Trigger+Configuration>) is active all inputs are ignored: both the detector and the feedback controller stand still.  Note that updates are still generated: this ensures that any spectral measurements made using the `:PLL:NCO:OFFSETWF` waveform remain accurate. |
+| Blanking | `:PLL:DET:BLANKING_S` | This can be set to "Ignore", in which case the blanking trigger is ignored, or to "Blanking".  If "Blanking" is selected, then while the blanking trigger (configured in [Trigger Configuration](mbf-Trigger-Configuration)) is active all inputs are ignored: both the detector and the feedback controller stand still.  Note that updates are still generated: this ensures that any spectral measurements made using the `:PLL:NCO:OFFSETWF` waveform remain accurate. |
 
 ## Readbacks
 
@@ -54,7 +53,7 @@ The readback PVs show the current measurements from the detector, all updating a
 | I, Q | `:PLL:FILT:I``:PLL:FILT:Q` | Detector readbacks in I and Q components.  To regard the response as a complex number, compute . |
 | Magnitude | `:PLL:FILT:MAG``:PLL:FILT:MAG_DB` | Magnitude of the detector response and converted to dB, relative to overflow at magnitude = 1.0. |
 | Phase | `:PLL:FILT:PHASE` | Phase of the detector response. |
-| Debug |  | Links to the <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851999/Tune+PLL+Debug> for a detailed view of the detector response. |
+| Debug |  | Links to the [Tune PLL Debug](mbf-Tune-PLL-Debug) for a detailed view of the detector response. |
 |  | `:PLL:DEBUG:ENABLE_S` | This PV indicates whether the debug readbacks are enabled.  This readback is normally not required, and the extra processing load can usefully be avoided by leaving this disabled when not required. |
 | Mag rel std | `:PLL:DEBUG:RSTD_ABS, :PLL:DEBUG:RSTD_ABS_DB` | "Magnitude relative standard deviation".  This pair of fields and "IQ rel std" below are an attempt to capture the quality of signal and lock as a single number.  This number should be small if there is a strong detector signal, but is not affected by the quality of the lock.  Given a debug IQ waveform  the relative standard deviation here is calculated as:\\frac{\\text{std}(\|\\vec{z}\|)}{\\langle\| \\vec{z}\|\\rangle}The `:RSTD_ABS_DB`  is simply . |
 | IQ rel std | `:PLL:DEBUG:RSTD, :PLL:DEBUG:RSTD_DB` | "IQ relative standard deviation".  This is intended to capture the quality of the PLL lock as a single number: this number should be small if there is little deviation in angle.  Give waveform  this is calculated as:\\frac{\\text{std}(\\vec{z})}{\|\\langle \\vec{z}\\rangle\|}Again, `:RSTD_DB`  is simply . |
