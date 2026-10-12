@@ -1,6 +1,6 @@
 # NCO Gain Configuration
 
-
+![](images/nco_gain.png)
 
 This pop-up page is used to edit the gain for any of the programmable NCOs. The gain can be set by selecting from a range of fixed gains, entering a gain in dB, or entering a scalar fraction. The following PVs are controlled here:
 
