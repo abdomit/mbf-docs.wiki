@@ -6,8 +6,7 @@ This page presents an introduction to some of the detailed signal processing sta
 
 The figure below shows the main processing block and how the data capture choices can be routed.
 
-
-  
+![](images/acquisition.png)
 
 Five data capture destinations are show here:
 
@@ -20,6 +19,7 @@ Five data capture destinations are show here:
 
 The figure below sketches the gathering of the five possible output sources into the DAC output.
 
+![](images/dac_out_mux.png)
 
 Each output source is scaled in two stages: there is a fixed scale (and output enable, not shown here), which applies equally to all bunches, together with a separate scaling factor for each bunch together with a final output enable flag.  For the four NCOs the "fixed" output scale is a number in the range 0 to 1, for the feedback FIR signal the scaling is a number in the range 27 to 2-7 (+42dB to -42dB).
 
@@ -27,6 +27,7 @@ For all five sources the bunch by bunch scaling is a number in the range -8 to +
 
 # Overflow Detection
 
+![](images/overflows.png)
 
 This figure shows the processing stages together with the overflow detection events at each stage.
 
