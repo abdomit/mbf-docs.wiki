@@ -1,6 +1,6 @@
 # Sequencer Setup
 
-
+![](images/sequencer.png)
 
 The sequencer has up to 7 programmable states which can be configured through this screen.  When the sequencer is triggered it starts at the state configured in `:SEQ:PC_S` and counts down; when state 1 completes the sequencer programme is complete, unless the super-sequencer is also in use.
 
@@ -22,7 +22,7 @@ Each sequencer state is controlled by the following PVs.
 | NCO Magnitude | `:SEQ:n:GAIN_DB_S, :SEQ:n:ENABLE_S` | This determines the gain of the swept NCO excitation in 6dB steps, with 0dB corresponding to full scale DAC excitation.  `:ENABLE_S` must be set to "On" for a signal to be generated. |
 | Bunch Bank | `:SEQ:n:BANK_S` | This determines which of the four available bunch configuration banks is selected during the operation of this state. |
 | Blanking | `:SEQ:n:BLANK_S` | If this is set to "Blanking" then the detector will be temporarily disabled during the blanking window and the dwell time will be extended. |
-| Data window | `:SEQ:n:ENWIN_S` | If this is set to "Windowed" then the detector data will be multiplied by the data window configured in <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/852003/Detector+Window+Setup>. |
+| Data window | `:SEQ:n:ENWIN_S` | If this is set to "Windowed" then the detector data will be multiplied by the data window configured in [Detector Window Setup](mbf-Detector-Window-Setup). |
 | Tune PLL | `:SEQ:n:TUNE_PLL_S` | If this is set to "Follow" then the Tune PLL offset will be continuously added to the sweep NCO frequency.  This is designed to allow a swept tune to track dynamic changes in the tune. |
 | Data capture | `:SEQ:n:CAPTURE_S` | This determines whether the detector is active during this sequencer state. |
 
@@ -54,4 +54,4 @@ The following PVs control the overall state of the sequencer and show basic info
 | Freq offset | `:SEQ:SUPER:OFFSET_S` | On this screen this field shows the super sequencer offset for super sequencer state zero. |
 | Steady state | `:SEQ:0:BANK_S` | This field determines which bunch configuration bank is active when the sequencer is idle. |
 
-The button "Super Seq" links to <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/852005/Super+Sequencer+Setup>.
+The button "Super Seq" links to [Super Sequencer Setup](mbf-Super-Sequencer-Setup).
