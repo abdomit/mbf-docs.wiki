@@ -1,7 +1,6 @@
 # Bunch Bank Control \(Version 1\.3\)
 
-  
-
+![](images/bunch_waveforms_13.png)
 
 This panel shows the control configuration for a single bunch bank.  The bunch control is determined by three waveforms, which can written to directly as waveform PVs, or can be individually edited using the controls on this page.  These are the three waveform PVs (each prefixed with `$(device):$(axis)`, with `n` from 0 to 3):
 
@@ -16,7 +15,7 @@ This panel shows the control configuration for a single bunch bank.  The bunch 
 | 8 | Tune PLL output.  Select this for the tune PLL NCO. |  |
 | Bunch Gains | `:BUN:n:GAINWF_S` | Individual bunch gains, should be a number in the range -1 to 1 for each bunch. |
 
-The bottom right of this screen, labelled "Settings", shows a summary of the three waveforms, as described in the Bunch Bank section of the <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851987/Sequencer+and+Bunch+Control> page.
+The bottom right of this screen, labelled "Settings", shows a summary of the three waveforms, as described in the Bunch Bank section of the [Sequencer and Bunch Control](mbf-Sequencer-and-Bunch-Control) page.
 
 ## Bunch Waveform Setting
 
@@ -61,8 +60,6 @@ The various syntactic options are described below:
 
 Valid examples are:
 
-|  |  |
-| --- | --- |
 | `:` | Selects all bunches |
 | `1 2 5 6` | Selects four named bunches |
 | `0:935` | Also selects all bunches (at DLS with 936 bunch ring) |
