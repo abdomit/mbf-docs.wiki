@@ -1,13 +1,13 @@
 # Direct Memory Access API
 
-For fast access to large amounts of data from the fast memory and detector memory there is a separate channel provided by a dedicated socket.  Currently only matlab support is provided for fast readout, but the socket interface is straightforward and is documented below.  See <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/852009/Matlab+Scripts> for documentation of the matlab scripts.
+For fast access to large amounts of data from the fast memory and detector memory there is a separate channel provided by a dedicated socket.  Currently only matlab support is provided for fast readout, but the socket interface is straightforward and is documented below.  See [Matlab Scripts](home-Matlab-Scripts) for documentation of the matlab scripts.
 
 
 ## Matlab API
 
-See [Fast memory readout](https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/852009/Matlab+Scripts#MatlabScripts-Fastmemoryreadout) for documentation of readout from fast memory using Matlab.
+See [Fast memory readout](home-Matlab-Scripts#fast-memory-readout) for documentation of readout from fast memory using Matlab.
 
-See [Detector readout](https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/852009/Matlab+Scripts#MatlabScripts-Detectorreadout) for documentation of readout from detector memory using Matlab.
+See [Detector readout](#detector-readout) for documentation of readout from detector memory using Matlab.
 
 See below for the underlying direct socket API.
 
