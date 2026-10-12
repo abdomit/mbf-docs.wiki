@@ -8,27 +8,34 @@ Some precautions have to be taken when installing the FMC cards on the FMC carri
 
 First un-screw the front panel.
 
+![](images/Install_01.jpg)
 
 The two FMC cards just need to be plugged in the FMC connector, but unfortunately the mechanical tolerances are a bit tight and you cannot plug the FMC-500 due to the FPGA heat sink. You just have to gently pinch the heat sink with a pair of pliers.
 
+![](images/Install_02.jpg)
 
 After that the FMC-500 will fit in the FMC connector.
 
+![](images/Install_04.jpg)
 
 You can also add spacers (like [these ones](http://uk.farnell.com/duratool/dtrfahssffm2-5-10-5/standoff-hex-female-steel-10mm/dp/2505968)).
 
+![](images/Install_03.jpg)
 
 # Avoid short-circuits with DIO FMC card
 
 Another mechanical tolerance issue was encounter regarding the DIO FMC card, leading to a short-circuit. The symptom of this problem was an LED from the front panel that was more intense than the second one, and its colour turned yellow instead of green. This LED was always shining even when it was not expected.
 
-  
-
+![](images/Install_05.jpg)
 
 This was due to a short circuit between one leg of the LED and the grounded metallic frame of the AMC525.
 
+![](images/Install_06.jpg)
 
 To avoid this it is therefore advised to cut all the components' legs as short as possible.
 
+![](images/Install_08.jpg)
 
 And add an insulating rubber tape on the two FMC cards to avoid short-circuits.
+
+![](images/Install_09.jpg)
