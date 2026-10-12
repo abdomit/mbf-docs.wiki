@@ -7,7 +7,7 @@ The different steps of installation are the following:
 
 ## E-key configuration
 
-AMC720's Gigabit Ethernet ports have to be configured correctly (c.f. <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851990/Bringing+up+MBF> → E-key configuration → CPU e-key).
+AMC720's Gigabit Ethernet ports have to be configured correctly (c.f. [Bringing up MBF](home-Bringing-up-MBF) → E-key configuration → CPU e-key).
 
 ## BIOS configuration
 
@@ -17,6 +17,7 @@ Enter BIOS to change a few things:
 
 In the boot menu we changed the boot order to first try to do a PXE boot, and then boot on the SSD.
 
+![](images/03-boot_hl_HD_priorities.PNG)
 
 In Network Device BBS Priorities we disable all network interface but "IBA GE Slot 0103 v1350", which corresponds to the front panel connector labelled "Eth0".  It will just speed up a little the boot process.
 
@@ -49,6 +50,7 @@ Before starting installation, you have to specify that standard output is redire
 console=ttyS0,9600n8
 ```
 
+![](images/PXE.PNG)
 
 The installation should go quite smoothly now.
 
@@ -56,6 +58,7 @@ The installation should go quite smoothly now.
 
 Once installation is done, you still have to modify GRUB default's entry in order to add the output redirection to serial port.
 
+![](images/GRUB.PNG)
 
 Just as we did before, you have to add the following argument:
 
@@ -69,6 +72,7 @@ However, you may want to change serial port's speed now to 115200 bauds in order
 
 Enter the BIOS, go in Advanced → Serial Port Console Redirection, and change Bits per second to 115200.
 
+![](images/04-Advanced_serial_settings.PNG)
 
 Be careful that you have to change the console option accordingly in GRUB's boot entries.  You will have also to change GRUB's configuration in order to see its prompt menu at startup with this new speed (I don't remember our to do this unfortunately).
 
