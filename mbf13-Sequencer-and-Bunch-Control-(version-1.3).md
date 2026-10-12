@@ -1,16 +1,16 @@
 # Sequencer and Bunch Control \(version 1\.3\)
 
-
+![](images/control_13.png)
 
 This screen is used to control the sequencer and the associated bunch configurations.
 
 ## Sequencer
 
-This view of the sequencer shows the configuration for state #1.  For a complete view of the sequencer see <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/852002/Sequencer+Setup>, where all 7 states can be configured and the behaviour of each field is described.
+This view of the sequencer shows the configuration for state #1.  For a complete view of the sequencer see [Sequencer Setup](mbf-Sequencer-Setup), where all 7 states can be configured and the behaviour of each field is described.
 
 ## Bunch Bank
 
-This section shows a summary of the setup of each of the four available bunch control banks and provides links to the <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/852004/Bunch+Bank+Control> screen where each bank can be reconfigured.  For each bank the following information is shown (each PV prefixed with `$(device):$(axis)` and n running from 0 to 3).
+This section shows a summary of the setup of each of the four available bunch control banks and provides links to the [Bunch Bank Control](mbf-Bunch-Bank-Control) screen where each bank can be reconfigured.  For each bank the following information is shown (each PV prefixed with `$(device):$(axis)` and n running from 0 to 3).
 
 | Title | PV | Description |
 | --- | --- | --- |
