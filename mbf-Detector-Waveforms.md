@@ -2,9 +2,9 @@
 
 | Waveform View |
 | --- |
-|  |
+| ![](images/detwf.png) |
 | I/Q 2-D View |
-|  |
+| ![](images/detiq.png) |
 
 These windows shows views of the most recent capture from the selected detector, illustrating the following waveform PVs (each PV prefixed with `$(device):$(axis)` and `n` running from 0 to 3):
 
