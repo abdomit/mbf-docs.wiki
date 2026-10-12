@@ -27,11 +27,13 @@ The MBF control system at Diamond consists of the following hardware:
 
 ## Populating the crate
 
-- The two FMC cards must be placed in the AMC 525 carrier in the correct slots, with the Digital I/O card in slot 0 and the FMC 500 in slot 1 (more details and pictures in [this section](https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851983/Hardware+preparation+detailed+with+pictures)).  See the image below to verify the correct configuration:   
+- The two FMC cards must be placed in the AMC 525 carrier in the correct slots, with the Digital I/O card in slot 0 and the FMC 500 in slot 1 (more details and pictures in [this section](setup-Hardware-preparation-(detailed,-with-pictures))).  See the image below to verify the correct configuration:   
+  
+![](images/IMG_1151.JPG)
   
 Note that because of an address conflict on the shared IPMI I2C bus between the programmable input threshold DAC on the CTI-FMC-DIO and a temperature sensor on the AMC525 (and thus a MTCA IPMI alert which won't go away), it is necessary to make a modification to the DIO card to reassign the address to an unused address. This done by cutting the track to ADDR1:  
   
-  
+![](images/IMG_1250.JPG)
   
 - When placing the AMC cards in the crate it seems that it is necessary to be careful about which cards are (logically) adjacent to the processor card.  To avoid problems, at DLS we installed the processor card in slot 6 and the carrier cards in slots 2 and 3 (note that these slot numbers don't correspond to the PCIe addresses which we'll encounter later).  Specifically, it seems that with the processor card in slot 6 we need to avoid placing a carrier card in slot 5, as otherwise the processor card tries to boot from non-existent mass storage in this slot!
 - At this point its a good idea to ensure that all serial ports are configured with the same data rate.  The default line speed is 115200 8N1 for all ports except for the CPU console which defaults to 9600 8N1.
@@ -163,7 +165,7 @@ These are all SSMC sockets.  The connectors should not be tighter than finger t
 
 # System Software Setup
 
-At this point the MTCA crate and all cards should be in a position to power up.  Now tangle with the BIOS and install your choice of Linux (RHEL 7 for DLS, Debian 9 at the ESRF (see installation notes [here](https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/852012/Debian+9+installation))).  No special drivers (except for the MBF driver, we'll get onto that) need to be installed, but you'll probably want IPMI administration configured.
+At this point the MTCA crate and all cards should be in a position to power up.  Now tangle with the BIOS and install your choice of Linux (RHEL 7 for DLS, Debian 9 at the ESRF (see installation notes [here](setup-Debian-9-installation)).  No special drivers (except for the MBF driver, we'll get onto that) need to be installed, but you'll probably want IPMI administration configured.
 
 ## Networking
 
@@ -300,7 +302,7 @@ Also note that every time MBF is restarted, the DAC output is disabled.  This i
 
 ## Helper Tools
 
-A number of <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851991/Helper+Tools> are documented on the linked page.
+A number of [Helper Tools](home-Helper-Tools) are documented on the linked page.
 
 ## Restarting the IOC
 
