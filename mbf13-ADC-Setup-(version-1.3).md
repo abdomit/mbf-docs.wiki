@@ -1,6 +1,6 @@
 # ADC Setup \(version 1\.3\)
 
-
+![](images/adc_13.png)
 
 This screen provides access to all controls for configuring a single channel of ADC input.  The following PVs can be set here (all prefixed with `$(device):$(axis)`):
 
@@ -30,5 +30,8 @@ Due to the sampling process of the filter, best results are achieved by setting 
 
 The magnitude and phase response of each filter is shown in the figures below:
 
+![](images/fill-reject-mag.png)
+
+![](images/fill-reject-angle.png)
 
 The matlab scripts for capturing and plotting these curves can be found in the `docs` directory as `capture_fill_reject.m` and `plot_fill_reject.m`.
