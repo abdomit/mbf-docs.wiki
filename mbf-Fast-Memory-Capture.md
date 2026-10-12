@@ -1,10 +1,10 @@
 # Fast Memory Capture
 
-
+![](images/memory.png)
 
 This screen shows the status and configuration of the fast memory capture system.
 
-For direct access to the full memory buffer, see [Matlab Fast memory readout](https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/852009/Matlab+Scripts#MatlabScripts-Fastmemoryreadout) for the Matlab interface, or [Socket Fast memory readout](https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851977/Direct+Memory+Access+API#DirectMemoryAccessAPI-Fastmemoryreadout) for the underlying socket API.
+For direct access to the full memory buffer, see [Matlab Fast memory readout](home-Matlab-Scripts#fast-memory-readout) for the Matlab interface, or [Socket Fast memory readout](home-Direct-Memory-Access-API#fast-memory-readout) for the underlying socket API.
 
 All PVs below are prefixed with `$(device)`.
 
@@ -12,7 +12,7 @@ Two graphs are shown at the top:
 
 | Title | PV | Description |
 | --- | --- | --- |
-| Channel 0, Channel 1 | `:MEM:WF0, :MEM:WF1` | Window into data captured on channels 0 and 1.  The starting point of the window is determined by the `:MEM:OFFSET_S` field, but for reading large amounts of data the <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851977/Direct+Memory+Access+API> is recommended. |
+| Channel 0, Channel 1 | `:MEM:WF0, :MEM:WF1` | Window into data captured on channels 0 and 1.  The starting point of the window is determined by the `:MEM:OFFSET_S` field, but for reading large amounts of data the [Direct Memory Access API](home-Direct-Memory-Access-API) is recommended. |
 
 The selection is controlled by three interacting PVs.  Data can be captured from ADC, FIR, or DAC data from either axis, and two channels of bunch by bunch data can be captured at any time.
 
@@ -25,9 +25,9 @@ The ADC and DAC sources can be selected, and their control PVs are copied here:
 
 | Title | PV | Description |
 | --- | --- | --- |
-| ADC X, ADC Y | `:ADC:DRAM_SOURCE_S` | Source of ADC data, configured on <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851998/ADC+Setup> page. |
-| Fill reject length | `:ADC:REJECT_COUNT_S` | Length of fill reject filter, configured on <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851998/ADC+Setup> page. |
-| DAC X, DAC Y | `:DAC:DRAM_SOURCE_S` | Source of DAC data, configured on <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851989/DAC+Setup> page. |
+| ADC X, ADC Y | `:ADC:DRAM_SOURCE_S` | Source of ADC data, configured on [ADC Setup](mbf-ADC-Setup) page. |
+| Fill reject length | `:ADC:REJECT_COUNT_S` | Length of fill reject filter, configured on [ADC Setup](mbf-ADC-Setup) page. |
+| DAC X, DAC Y | `:DAC:DRAM_SOURCE_S` | Source of DAC data, configured on [DAC Setup](mbf-DAC-Setup) page. |
 
 The remaining PVs are used for general control.
 
