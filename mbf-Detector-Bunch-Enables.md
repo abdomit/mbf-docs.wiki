@@ -1,10 +1,10 @@
 # Detector Bunch Enables
 
-
+![](images/det_bunches.png)
 
 This screen shows one waveform PV (`:DET:n:BUNCHES_S`, prefixed with `$(device):$(axis)`, `n` in range 0 to 3), each point of which can be set to 0 or 1 to determine which bunches are included in the operation of the detector. 
 
-The controls at the bottom can be used to set or reset a selected range of bunches.  For a detailed explanation of the bunch selection field see the Bunch Select Syntax of the <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/852004/Bunch+Bank+Control> page, but a brief description of the "Set Bunches" section follows below.
+The controls at the bottom can be used to set or reset a selected range of bunches.  For a detailed explanation of the bunch selection field see the Bunch Select Syntax of the [Bunch Bank Control](mbf-Bunch-Bank-Control) page, but a brief description of the "Set Bunches" section follows below.
 
 | Name | PV | Description |
 | --- | --- | --- |
@@ -14,7 +14,7 @@ The controls at the bottom can be used to set or reset a selected range of bunch
 | Enable | `:DET:n:SET_SELECT_S` | Processing this PV enables the detector for the selected bunches. |
 | Disable | `:DET:n:RESET_SELECT_S` | Processing this PV disables the detector for the selected bunches. |
 
-For the <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851988/Tune+PLL> detector bunch control the PV names are slightly different:
+For the [Tune PLL](mbf-Tune-PLL) detector bunch control the PV names are slightly different:
 
 | Name | PV |
 | --- | --- |
