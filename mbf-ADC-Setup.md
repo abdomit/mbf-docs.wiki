@@ -1,6 +1,6 @@
 # ADC Setup
 
-
+![](images/adc.png)
 
 This screen provides access to all controls for configuring a single channel of ADC input.  All the PVs on this screen are prefixed with `$(device):$(axis)`.  There are three groups of PVs shown.  First the graph at the top.
 
@@ -23,10 +23,10 @@ On the right the DRAM and MMS sources are controlled:
 | Name | PV | Description |
 | --- | --- | --- |
 | MMS Input | `:ADC:MMS_SOURCE_S` | Min/Max/Sum data can be sourced from before or after the compensation filter or after the fill pattern reject filter. |
-| MMS |  | Link to <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/852013/Min+Max+Sum> screen for ADC. |
+| MMS |  | Link to [Min Max Sum](mbf-Min-Max-Sum) screen for ADC. |
 | Memory input | `:ADC:DRAM_SOURCE_S` | Data capture to memory can be sourced from before or after the compensation filter or after the fill pattern reject filter. |
 | Event | `:ADC:EVENT_LIMIT_S` | This should be set to a number in the range 0..1 to select the bunch motion threshold used to generate the ADC min/max event. This is generated whenever bunch motion exceeds the programmed limit and can be used to generate a trigger event. |
-| ADC min/max event | `:ADC:EVENT` | Indicates that a bunch min/max event as configured by `:ADC:EVENT_LIMIT_S` has been seen.  Note that this event is created as part of the <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/852013/Min+Max+Sum> processing, so the MMS input `:MMS_SOURCE_S` will affect which events are seen. |
+| ADC min/max event | `:ADC:EVENT` | Indicates that a bunch min/max event as configured by `:ADC:EVENT_LIMIT_S` has been seen.  Note that this event is created as part of the [Min Max Sum](mbf-Min-Max-Sum) processing, so the MMS input `:MMS_SOURCE_S` will affect which events are seen. |
 
 ## Fill Pattern Rejection Filter
 
@@ -36,5 +36,8 @@ Due to the sampling process of the filter, best results are achieved by setting 
 
 The magnitude and phase response of each filter is shown in the figures below:
 
+![](images/fill-reject-mag.png)
+
+![](images/fill-reject-angle.png)
 
 The matlab scripts for capturing and plotting these curves can be found in the `docs` directory as `capture_fill_reject.m` and `plot_fill_reject.m`.
