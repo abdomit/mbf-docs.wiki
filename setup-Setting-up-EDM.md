@@ -4,10 +4,11 @@ Getting EDM working can be a bit of a headache.  Two approaches are possible: b
 
 ## Portable EDM
 
+[portable_edm.tgz](images/portable_edm.tgz)
 
 Download the file above and untar to a sensible location.  This package is intended to be as self contained as possible and with luck will run on any compatible linux system.  Simply ensure that the enclosed `edm` script is on the path and run.
 
-Note that the <https://diamondlightsource.atlassian.net/wiki/download/attachments/852014/portable_edm.tgz?version=3&modificationDate=1542883821000&cacheVersion=1&api=v2> file above is more up to date than the equivalent file which can be found at [http://controls.diamond.ac.uk/downloads/other/files/alba\_tmbf](http://controls.diamond.ac.uk/downloads/other/files/alba_tmbf).
+Note that the file above is more up to date than the equivalent file which can be found at [http://controls.diamond.ac.uk/downloads/other/files/alba\_tmbf](http://controls.diamond.ac.uk/downloads/other/files/alba_tmbf).
 
 ## Building EDM
 
@@ -40,6 +41,7 @@ make -C extensions
 
 The extensions.tgz file is attached below:
 
+[extensions.tgz](images/extensions.tgz)
 
 ## Coping with error "No realize class procedure defined"
 
