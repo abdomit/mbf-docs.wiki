@@ -6,7 +6,7 @@
 
 By default AMC720 and UTC002 are configured for PCIe x4 operation.  The MBF can be operated in this mode, but it will not be optimal in term of data transfer speed.
 
-If you want to use the MBF with a PCIe x4 link (hence avoiding the modifications below), you need to change the e-key configuration of both AMC720 and AMC525 as compared to what is describe in <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851990/Bringing+up+MBF>: you will use PCIe ports 4-7 instead of ports 4-11.
+If you want to use the MBF with a PCIe x4 link (hence avoiding the modifications below), you need to change the e-key configuration of both AMC720 and AMC525 as compared to what is describe in [Bringing up MBF](home-Bringing-up-MBF): you will use PCIe ports 4-7 instead of ports 4-11.
 
 # Change DIP switch configuration on AMC720
 
@@ -20,10 +20,11 @@ The AMC720 description for this switch is:
 
 When this switch is set to OFF, it looks like this:
 
+![](images/20180405_171915_up.jpg)
 
 # E-key configuration
 
-If it wasn't done before, e-key has to be configured to enable PCIe link in x8 mode (see <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851990/Bringing+up+MBF>).
+If it wasn't done before, e-key has to be configured to enable PCIe link in x8 mode (see [Bringing up MBF](home-Bringing-up-MBF)).
 
 # Configure DA135 for 8 lanes
 
