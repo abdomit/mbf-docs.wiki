@@ -80,8 +80,6 @@ The various syntactic options are described below:
 
 Valid examples are:
 
-|  |  |
-| --- | --- |
 | `:` | Selects all bunches |
 | `1 2 5 6` | Selects four named bunches |
 | `0:935` | Also selects all bunches (at DLS with 936 bunch ring) |
