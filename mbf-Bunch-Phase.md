@@ -1,8 +1,8 @@
 # Bunch Phase
 
+![](images/phase.png)
 
-
-Measurement of bunch phase for LMBF mode.  This shows the magnitude and phase of each bunch using the dual ADC inputs I and Q.  This is only available in LMBF mode.
+Measurement of bunch phase for LMBF mode.  This shows the magnitude and phase of each bunch using the dual ADC inputs I and Q.  This is only available in LMBF mode.
 
 All PVs described here are prefixed with `$(device):$(axis01)`, where `$(axis01)` is normally `IQ`.
 
