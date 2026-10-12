@@ -2,6 +2,7 @@
 
 This screen shows the overall system status of the feedback processing chain.
 
+![](images/status.png)
 
 In the Data Flow section, each processing channel has eight monitored stages, each of which shows an alarm state (red on this display) if there is a problem at that stage, as described below.  Each PV is prefixed with `$(device):$(axis)` for each axis.
 
@@ -28,4 +29,4 @@ The final Turn Clock section shows one status PV:
 
 | PV | Description |
 | --- | --- |
-| `:DLY:TURN:STATUS` | This shows the turn clock synchronisation status as described under <https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851994/Clock+Fine+Delay+Control>. |
+| `:DLY:TURN:STATUS` | This shows the turn clock synchronisation status as described under [Clock Fine Delay Control](mbf-Clock-Fine-Delay-Control). |
