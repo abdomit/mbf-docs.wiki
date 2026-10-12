@@ -1,6 +1,6 @@
 # System Info
 
-
+![](images/info.png)
 
 This shows static configuration and version information about the system.  The following PVs (all prefixed with device name `$(device)`) are shown here:
 
