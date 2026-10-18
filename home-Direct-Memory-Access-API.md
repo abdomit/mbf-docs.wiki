@@ -153,7 +153,7 @@ Averaged samples.  Used if `D` is selected without `T`.
 | `C channel` | If this is set then `channel` must be 0 or 1 and only the requested channel is sent. |
 | `B bunch` | If specified then data for the selected bunch only will be sent.  This cannot be combined with `D` or `T`. |
 | `D decimation` | If specified then turns will be averaged over the specified number of turns, bunch-by-bunch, to reduce the amount of data returned.  If `T` is not specified data will be returned as 32-bit IEEE floats. |
-| `T tune` | If specified then data will be frequency shifted by multiplying by , where is the selected frequency and  is the number of bunches per turn, and counts bunches. |
+| `T tune` | If specified then data will be frequency shifted by multiplying by $\exp{ \left( 2 \pi i \frac{f_\mathrm{T}}{N_\text{turn}} t \right) }$, where $f_\mathrm{T}$ is the selected frequency and $N_\text{turn}$ is the number of bunches per turn, and $t$ counts bunches. |
 | `L` | This requests that the channel be locked for readout. |
 | `W timeout` | This specifies an optional timeout for locking.  The timeout value should be supplied as an integer number of milliseconds.  The default timeout is 0. |
 
