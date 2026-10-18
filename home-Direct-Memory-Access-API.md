@@ -39,7 +39,7 @@ $ echo M1 |nc ts-di-lmbf-01 8888 |hd
 00000ea0  ff                                                |.|
 ```
 
-Here the leading null can be suppressed by sending `RM1` instead.  Data is returned as a sequence of pairs of 16-bit integers, alternating between values from channel 0 and channel 1, and with a leading null character, unless `R` or `C` options are used to change the behaviour.
+Here the leading null can be suppressed by sending `RM1` instead.  Data is returned as a sequence of pairs of 16-bit integers, alternating between values from channel 0 and channel 1, and with a leading null character, unless `R` or `C` options are used to change the behaviour.
 
 #### Data format
 
@@ -153,7 +153,7 @@ Averaged samples.  Used if `D` is selected without `T`.
 | `C channel` | If this is set then `channel` must be 0 or 1 and only the requested channel is sent. |
 | `B bunch` | If specified then data for the selected bunch only will be sent.  This cannot be combined with `D` or `T`. |
 | `D decimation` | If specified then turns will be averaged over the specified number of turns, bunch-by-bunch, to reduce the amount of data returned.  If `T` is not specified data will be returned as 32-bit IEEE floats. |
-| `T tune` | If specified then data will be frequency shifted by multiplying by $\exp{ \left( 2 \pi i \frac{f_\mathrm{T}}{N_\text{turn}} t \right) }$, where $f_\mathrm{T}$ is the selected frequency and $N_\text{turn}$ is the number of bunches per turn, and $t$ counts bunches. |
+| `T tune` | If specified then data will be frequency shifted by multiplying by $\exp{ \left( 2 \pi i \frac{f_\mathrm{T}}{N_\text{turn}} t \right) }$, where $f_\mathrm{T}$ is the selected frequency and $N_\text{turn}$ is the number of bunches per turn, and $t$ counts bunches. |
 | `L` | This requests that the channel be locked for readout. |
 | `W timeout` | This specifies an optional timeout for locking.  The timeout value should be supplied as an integer number of milliseconds.  The default timeout is 0. |
 
@@ -181,12 +181,12 @@ The format of returned data depends on the selected options.  The following blo
 3. Detector data.  This consists of `N` rows of samples where each row consists of a pair of 32-bit samples I, Q in sequence for each active detector.  For example, if 2 detectors are active then the data sequence would be (where  and  are the samples for detector at time ):
 
    Note that the detector data is not corrected for phase, see below for the correction algorithm.
-4. Frequency scale, if option S selected.  This is a sequence of N integers recording the sweep frequency of each sample.  The integer size and scaling factor depend on whether `S` or `SL` was specified, as shown in the table below:
+4. Frequency scale, if option `S` selected.  This is a sequence of N integers recording the sweep frequency of each sample.  The integer size and scaling factor depend on whether `S` or `SL` was specified, as shown in the table below:
 
 | Arg | Integer bits | Scaling |
 |-----|--------------|---------|
-| `S` | 32 |  |
-| `SL` | 64 |  |
+| `S` | 32 | $K_S = 2^{-32}$ |
+| `SL` | 64 | $K_S = 2^{-48}$ |
 
 The sweep frequency is recorded in units of  revolutions per bunch, such that the frequency in tunes is obtained by multiplying by the number of bunches in the machine.  In other words, given a frequency reading of  as an integer, the corresponding tune frequency is  and the frequency in Hertz is where is the number of bunches per machine revolution and is the machine RF frequency in Hertz. 5. Timebase, if option `T` selected.  This is a sequence of `N` 32-bit integers recording the start time of each sample in units of machine turns.
 
