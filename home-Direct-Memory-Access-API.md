@@ -2,7 +2,6 @@
 
 For fast access to large amounts of data from the fast memory and detector memory there is a separate channel provided by a dedicated socket.  Currently only matlab support is provided for fast readout, but the socket interface is straightforward and is documented below.  See [Matlab Scripts](home-Matlab-Scripts) for documentation of the matlab scripts.
 
-
 ## Matlab API
 
 See [Fast memory readout](home-Matlab-Scripts#fast-memory-readout) for documentation of readout from fast memory using Matlab.
@@ -49,23 +48,104 @@ The format of the returned data depends on the selected options.  The following
 1. Unless `R` is specified, an initial null byte is sent to indicate success, or the entire returned data is a printable error message.
 2. An optional eight byte header, if option `F` selected:
 
-| Offset | Length | Description |  |  |
-| --- | --- | --- | --- | --- |
-| 0 | 4 | Number of samples that will be sent. |  |  |
-| 4 | 2 | Number of channels per sample, 1 or 2. |  |  |
-| 6 | 2 | Specifies the memory format for each sample in the data stream, as determined by the command options.   One of the following values:FormatData TypeBytes per SampleOptionDescription0int162-Raw samples as read from memory.  Used if neither `D` nor `T` selected.1float324`D`Averaged samples.  Used if `D` is selected without `T`.2complex648`T`Averaged frequency shifted samples in IQ complex format. |  |  |
-| Format | Data Type | Bytes per Sample | Option | Description |
-| 0 | int16 | 2 | - | Raw samples as read from memory.  Used if neither `D` nor `T` selected. |
-| 1 | float32 | 4 | `D` | Averaged samples.  Used if `D` is selected without `T`. |
-| 2 | complex64 | 8 | `T` | Averaged frequency shifted samples in IQ complex format. |
+<table>
+<tr>
+<th>Offset</th>
+<th>Length</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>0</td>
+<td>4</td>
+<td>Number of samples that will be sent.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>2</td>
+<td>Number of channels per sample, 1 or 2.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>2</td>
+<td>
 
-     
+Specifies the memory format for each sample in the data stream, as determined by the command options.   One of the following values:
+
+<table>
+<tr>
+<th>
+
+**Format**
+
+<figure></figure></th>
+<th>
+
+**Data Type**
+
+<figure></figure></th>
+<th>
+
+**Bytes per Sample**
+
+<figure></figure></th>
+<th>
+
+**Option**
+
+<figure></figure></th>
+<th>
+
+**Description**
+</th>
+</tr>
+<tr>
+<td>0</td>
+<td>int16</td>
+<td>2</td>
+<td>
+
+\-
+</td>
+<td>
+
+Raw samples as read from memory.  Used if neither `D` nor `T` selected.
+</td>
+</tr>
+<tr>
+<td>1</td>
+<td>float32</td>
+<td>4</td>
+<td>
+
+`D`
+</td>
+<td>
+
+Averaged samples.  Used if `D` is selected without `T`.
+</td>
+</tr>
+<tr>
+<td>2</td>
+<td>complex64</td>
+<td>8</td>
+<td>
+
+`T`
+</td>
+<td>Averaged frequency shifted samples in IQ complex format.</td>
+</tr>
+</table>
+
+</td>
+</tr>
+</table>
+
 3. The data is sent as specified in the header above with each sample occupying 2, 4, or 8 bytes according to whether `D` or `T` have been selected.
 
 #### Command Options
 
 | Argument | Description |
-| --- | --- |
+|----------|-------------|
 | `R` | This option suppresses the leading zero and error reporting. |
 | `count` | This mandatory argument specifies how many turns of data have been requested. |
 | `F` | If this option is set then the memory data will be preceded by an eight byte header describing the format of the data.  The header format is described above. |
@@ -73,7 +153,7 @@ The format of the returned data depends on the selected options.  The following
 | `C channel` | If this is set then `channel` must be 0 or 1 and only the requested channel is sent. |
 | `B bunch` | If specified then data for the selected bunch only will be sent.  This cannot be combined with `D` or `T`. |
 | `D decimation` | If specified then turns will be averaged over the specified number of turns, bunch-by-bunch, to reduce the amount of data returned.  If `T` is not specified data will be returned as 32-bit IEEE floats. |
-| `T tune` | If specified then data will be frequency shifted by multiplying by , where  is the selected frequency and  is the number of bunches per turn, and  counts bunches. |
+| `T tune` | If specified then data will be frequency shifted by multiplying by , where is the selected frequency and  is the number of bunches per turn, and counts bunches. |
 | `L` | This requests that the channel be locked for readout. |
 | `W timeout` | This specifies an optional timeout for locking.  The timeout value should be supplied as an integer number of milliseconds.  The default timeout is 0. |
 
@@ -83,8 +163,6 @@ The format of the returned data depends on the selected options.  The following
 [R] D axis [F] [S [L]] [T] [L [W timeout]]
 ```
 
-  
-
 #### Data Format
 
 The format of returned data depends on the selected options.  The following blocks of data may be sent, depending on options:
@@ -93,31 +171,27 @@ The format of returned data depends on the selected options.  The following blo
 2. A optional twelve byte header, if option `F` selected:
 
 | Offset | Length | Description |
-| --- | --- | --- |
+|--------|--------|-------------|
 | 0 | 1 | Number of active detectors. |
 | 1 | 1 | Mask of active detectors, detector `n` is active if bit `n` is set for `n` in range 0 to 3. |
 | 2 | 2 | Compensation delay in bunches. |
 | 4 | 4 | Number of samples `N` captured by detector. |
 | 8 | 4 | Number of bunches in a machine revolution. |
 
-     
-3. Detector data.  This consists of `N` rows of samples where each row consists of a pair of 32-bit samples I, Q in sequence for each active detector.  For example, if 2 detectors are active then the data sequence would be (where  and  are the samples for detector  at time ):
-
-   
+3. Detector data.  This consists of `N` rows of samples where each row consists of a pair of 32-bit samples I, Q in sequence for each active detector.  For example, if 2 detectors are active then the data sequence would be (where  and  are the samples for detector at time ):
 
    Note that the detector data is not corrected for phase, see below for the correction algorithm.
 4. Frequency scale, if option S selected.  This is a sequence of N integers recording the sweep frequency of each sample.  The integer size and scaling factor depend on whether `S` or `SL` was specified, as shown in the table below:
 
 | Arg | Integer bits | Scaling |
-| --- | --- | --- |
+|-----|--------------|---------|
 | `S` | 32 |  |
 | `SL` | 64 |  |
 
-   The sweep frequency is recorded in units of  revolutions per bunch, such that the frequency in tunes is obtained by multiplying by the number of bunches in the machine.  In other words, given a frequency reading of  as an integer, the corresponding tune frequency is  and the frequency in Hertz is  where  is the number of bunches per machine revolution and  is the machine RF frequency in Hertz.
-5. Timebase, if option `T` selected.  This is a sequence of `N` 32-bit integers recording the start time of each sample in units of machine turns.
+The sweep frequency is recorded in units of  revolutions per bunch, such that the frequency in tunes is obtained by multiplying by the number of bunches in the machine.  In other words, given a frequency reading of  as an integer, the corresponding tune frequency is  and the frequency in Hertz is where is the number of bunches per machine revolution and is the machine RF frequency in Hertz. 5. Timebase, if option `T` selected.  This is a sequence of `N` 32-bit integers recording the start time of each sample in units of machine turns.
 
 | Argument | Description |
-| --- | --- |
+|----------|-------------|
 | `R` | This option suppresses the leading zero and error reporting. |
 | `axis` | This mandatory argument specifies for which axis data will be returned. |
 | `F` | If this option is set then the detector data will be preceded by a twelve byte header describing the format of the data.  The header format is described above. |
@@ -126,13 +200,11 @@ The format of returned data depends on the selected options.  The following blo
 | `L` | This requests that the channel be locked for readout. |
 | `W timeout` | This specifies an optional timeout (in millisecond) for locking.  The timeout value should be supplied as an integer number of milliseconds.  The default timeout is 0. |
 
-  
-
 Note that it is impossible to specify 32-bit frequency scale with locking and no timebase: the option string for this would be `SL`, which is interpreted as a request for 48-bit frequency scale.
 
 As noted above, the detector data is not corrected for phase advance.  To do this correction, the following conversion is recommended:
 
-- Read compensation delay from field 2 (bytes 2-3) in header, call this  bunches.
-- Capture raw detector data as a sequence of I,Q pairs and convert to complex numbers  (here we have scaled to maximum range of ).
-- Capture raw frequency scale  and scale to .
+- Read compensation delay from field 2 (bytes 2-3) in header, call this bunches.
+- Capture raw detector data as a sequence of I,Q pairs and convert to complex numbers (here we have scaled to maximum range of ).
+- Capture raw frequency scale and scale to .
 - Compute corrected data as .
