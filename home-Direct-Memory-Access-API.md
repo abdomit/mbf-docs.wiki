@@ -153,7 +153,7 @@ Averaged samples.  Used if `D` is selected without `T`.
 | `C channel` | If this is set then `channel` must be 0 or 1 and only the requested channel is sent. |
 | `B bunch` | If specified then data for the selected bunch only will be sent.  This cannot be combined with `D` or `T`. |
 | `D decimation` | If specified then turns will be averaged over the specified number of turns, bunch-by-bunch, to reduce the amount of data returned.  If `T` is not specified data will be returned as 32-bit IEEE floats. |
-| `T tune` | If specified then data will be frequency shifted by multiplying by $\exp{ \left( 2 \pi i \frac{f_\mathrm{T}}{N_\text{turn}} t \right) }$, where $f_\mathrm{T}$ is the selected frequency and $N_\text{turn}$ is the number of bunches per turn, and $t$ counts bunches. |
+| `T tune` | If specified then data will be frequency shifted by multiplying by $\exp{ \left( 2 \pi i \frac{f_\mathrm{T}}{N_\text{turn}} t \right) }$, where $f_\mathrm{T}$ is the selected frequency and $N_\text{turn}$ is the number of bunches per turn, and $t$ counts bunches. |
 | `L` | This requests that the channel be locked for readout. |
 | `W timeout` | This specifies an optional timeout for locking.  The timeout value should be supplied as an integer number of milliseconds.  The default timeout is 0. |
 
@@ -178,17 +178,22 @@ The format of returned data depends on the selected options.  The following blo
 | 4 | 4 | Number of samples `N` captured by detector. |
 | 8 | 4 | Number of bunches in a machine revolution. |
 
-3. Detector data.  This consists of `N` rows of samples where each row consists of a pair of 32-bit samples I, Q in sequence for each active detector.  For example, if 2 detectors are active then the data sequence would be (where  and  are the samples for detector at time ):
+3. Detector data.  This consists of `N` rows of samples where each row consists of a pair of 32-bit samples I, Q in sequence for each active detector.  For example, if 2 detectors are active then the data sequence would be (where $I_{n,t}$ and $Q_{n,t}$ are the samples for detector $n$ at time $t$):
 
-   Note that the detector data is not corrected for phase, see below for the correction algorithm.
-4. Frequency scale, if option `S` selected.  This is a sequence of N integers recording the sweep frequency of each sample.  The integer size and scaling factor depend on whether `S` or `SL` was specified, as shown in the table below:
+    $I_{0,0} ; Q_{0,0} ; I_{1,0} ; Q_{1,0} ; I_{0,1} ; Q_{0,1} ; I_{1,1} ; Q_{1,1} ; \dots ; I_{0,N-1} ; Q_{0,N-1} ; I_{1,N-1} ; Q_{1,N-1}$
+
+    Note that the detector data is not corrected for phase, see below for the correction algorithm.
+
+4. Frequency scale, if option `S` selected.  This is a sequence of `N` integers recording the sweep frequency of each sample.  The integer size and scaling factor depend on whether `S` or `SL` was specified, as shown in the table below:
 
 | Arg | Integer bits | Scaling |
 |-----|--------------|---------|
 | `S` | 32 | $K_S = 2^{-32}$ |
 | `SL` | 64 | $K_S = 2^{-48}$ |
 
-The sweep frequency is recorded in units of  revolutions per bunch, such that the frequency in tunes is obtained by multiplying by the number of bunches in the machine.  In other words, given a frequency reading of  as an integer, the corresponding tune frequency is  and the frequency in Hertz is where is the number of bunches per machine revolution and is the machine RF frequency in Hertz. 5. Timebase, if option `T` selected.  This is a sequence of `N` 32-bit integers recording the start time of each sample in units of machine turns.
+The sweep frequency is recorded in units of $K_S$ revolutions per bunch, such that the frequency in tunes is obtained by multiplying by the number of bunches in the machine.  In other words, given a frequency reading of $s$ as an integer, the corresponding tune frequency is $K_S s N_\text{turn}$ and the frequency in Hertz is $K_S s f_{\text{rf}}$ where $N_\text{turn}$ is the number of bunches per machine revolution and $f_\text{rf}$ is the machine RF frequency in Hertz.
+
+5. Timebase, if option `T` selected.  This is a sequence of `N` 32-bit integers recording the start time of each sample in units of machine turns.
 
 | Argument | Description |
 |----------|-------------|
@@ -200,11 +205,12 @@ The sweep frequency is recorded in units of  revolutions per bunch, such that t
 | `L` | This requests that the channel be locked for readout. |
 | `W timeout` | This specifies an optional timeout (in millisecond) for locking.  The timeout value should be supplied as an integer number of milliseconds.  The default timeout is 0. |
 
-Note that it is impossible to specify 32-bit frequency scale with locking and no timebase: the option string for this would be `SL`, which is interpreted as a request for 48-bit frequency scale.
+> [!caution]
+> **Restriction on options.**  Note that it is impossible to specify 32-bit frequency scale with locking and no timebase: the option string for this would be `SL`, which is interpreted as a request for 48-bit frequency scale.
 
 As noted above, the detector data is not corrected for phase advance.  To do this correction, the following conversion is recommended:
 
-- Read compensation delay from field 2 (bytes 2-3) in header, call this bunches.
-- Capture raw detector data as a sequence of I,Q pairs and convert to complex numbers (here we have scaled to maximum range of ).
-- Capture raw frequency scale and scale to .
-- Compute corrected data as .
+- Read compensation delay from field 2 (bytes 2-3) in header, call this `d` bunches.
+- Capture raw detector data as a sequence of I,Q pairs and convert to complex numbers $z_t = 2^{-31}(\text{I}_t + i\text{Q}_t)$ (here we have scaled to maximum range of $\pm1$).
+- Capture raw frequency scale $s_t$ and scale to $f_t = K_S s_t$.
+- Compute corrected data as $c_t = \exp(-2 i \pi d f_t) z_t$.
