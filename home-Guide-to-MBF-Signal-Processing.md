@@ -21,9 +21,9 @@ The figure below sketches the gathering of the five possible output sources into
 
 ![](images/dac_out_mux.png)
 
-Each output source is scaled in two stages: there is a fixed scale (and output enable, not shown here), which applies equally to all bunches, together with a separate scaling factor for each bunch together with a final output enable flag.  For the four NCOs the "fixed" output scale is a number in the range 0 to 1, for the feedback FIR signal the scaling is a number in the range 27 to 2-7 (+42dB to -42dB).
+Each output source is scaled in two stages: there is a fixed scale (and output enable, not shown here), which applies equally to all bunches, together with a separate scaling factor for each bunch together with a final output enable flag.  For the four NCOs the "fixed" output scale is a number in the range 0 to 1, for the feedback FIR signal the scaling is a number in the range $2^7$ to $2^{-7}$ (+42dB to -42dB).
 
-For all five sources the bunch by bunch scaling is a number in the range -8 to +8 (so feedback and NCO drive can be reversed for selected bunches if requred) with a resolution of 2-14 (so +18dB to around -80dB).  Note that if the overall gain for an NCO output is more than 0dB the output will inevitably overflow.
+For all five sources the bunch by bunch scaling is a number in the range -8 to +8 (so feedback and NCO drive can be reversed for selected bunches if requred) with a resolution of $2^{-14}$ (so +18dB to around -80dB).  Note that if the overall gain for an NCO output is more than 0dB the output will inevitably overflow.
 
 # Overflow Detection
 
