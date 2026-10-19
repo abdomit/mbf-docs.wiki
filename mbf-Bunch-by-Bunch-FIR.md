@@ -27,3 +27,5 @@ We also have the following controls and indicators.  The gain and decimation PV
 | Overflow | `:FIR:OVF` | If the ADC input level is very high (close to full scale) and the FIR has more than 8 taps then it is numerically possible for overflow to occur during FIR processing.  This is independent of overflow that can occur when `:FIR:GAIN_S` is set high.  If this occurs, either reduce the ADC input level (this can be done by adjusting the ADC filter taps), or reduce the bunch by bunch FIR gain by reducing the value of the taps. |
 
 Finally, the FIR waveforms can be viewed and configured by clicking on the [Bunch by Bunch FIR Waveform Control](mbf-Bunch-by-Bunch-FIR-Waveform-Control) buttons.
+
+*A comment was added by G. Rehm, see [here](mbf-Bunch-by-Bunch-FIR_com).*
