@@ -28,3 +28,14 @@ These PVs are used to manage the synchronisation of the turn clock to the machin
 | Clock errors | `:DLY:TURN:RATE` | On each internal turn clock event we check whether the external turn clock is seen.  This PV, updated at 5Hz, indicates how often the two clocks are not synchronous |
 | Delay | `:DLY:TURN:OFFSET_S` | This programs a delay from the synchronised turn clock to the system turn clock used for all bunch alignment.  Setting this will determine which bunch in the machine fill is treated as "bunch zero" by the feedback processor. |
 | Skew | `:DLY:TURN:DELAY_S` | If the external turn clock is present but clock errors (`:DLY:TRG:TURN:RATE` \> 0%) are seen then there may be metastability between the external trigger and the internal clock.  This control adds an external delay (in units of 78ps) so that the metastable point can be avoided. |
+
+## Comments
+
+> **Michael Abbott**, *Jun 5, 2018*
+> 
+> Delay half-step now removed because of unavoidable glitches, see forum posting on TI forum.
+
+> **Michael Abbott**, *Jun 22, 2022*
+> 
+> For reference, also adding link to TI forum posting: [LMK04828: Making Dynamic Digital Delay work](https://e2e.ti.com/support/clock-timing-group/clock-and-timing/f/clock-timing-forum/685502/lmk04828-making-dynamic-digital-delay-work)
+
