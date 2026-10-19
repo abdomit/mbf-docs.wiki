@@ -295,14 +295,18 @@ The administration network connects to the MCH and the P2040 CPU on the AMC card
 
 MCH.  Connect to this as root with password root, or use `ipmitool`, for example:
 
-`ipmitool -I lan -H 192.168.40.250 -U '' -P '' shell`
+```
+ipmitool -I lan -H 192.168.40.250 -U '' -P '' shell
+```
 </td>
 </tr>
 <tr>
 <td>192.168.40.200</td>
 <td>
 
-AMC525.  If more than one AMC525 is installed the network address will need to be changed by logging on through the serial console (user root, no password) and editing `/etc/network/interfaces`.  Note that this CPU sees 4 network ports, but only `eth0` is used (`eth1` connects to MTCA port 1 which we're not using, and `eth2` and `eth3` connect to the FPGA where they will be ignored).This interface will be used for programming the FPGA.
+AMC525.  If more than one AMC525 is installed the network address will need to be changed by logging on through the serial console (user root, no password) and editing `/etc/network/interfaces`.  Note that this CPU sees 4 network ports, but only `eth0` is used (`eth1` connects to MTCA port 1 which we're not using, and `eth2` and `eth3` connect to the FPGA where they will be ignored).
+
+This interface will be used for programming the FPGA.
 </td>
 </tr>
 </table>
