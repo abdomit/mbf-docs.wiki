@@ -3,7 +3,9 @@
 | TMBF FIR Control |
 | --- |
 | ![](images/fir_tmbf.png) |
+
 | LMBF FIR Control |
+| --- |
 | ![](images/fir_lmbf.png) |
 
 This screen allows the bunch by bunch filters to be configured.  Normally the shape of the filter is automatically configured from the `:CYCLES_S`, `:LENGTH_S`, `:PHASE_S` settings, but the FIR can be written to `:TAPS_S` instead if `:USEWF_S` is set to "Waveform".
