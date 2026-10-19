@@ -6,7 +6,7 @@ This screen is used to control the sequencer and the associated bunch configurat
 
 ## Sequencer
 
-This view of the sequencer shows the configuration for state #1.  For a complete view of the sequencer see [Sequencer Setup](mbf-Sequencer-Setup), where all 7 states can be configured and the behaviour of each field is described.
+This view of the sequencer shows the configuration for state \#1.  For a complete view of the sequencer see [Sequencer Setup](mbf-Sequencer-Setup), where all 7 states can be configured and the behaviour of each field is described.
 
 ## Bunch Bank
 
