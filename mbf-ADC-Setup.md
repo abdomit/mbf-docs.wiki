@@ -23,10 +23,10 @@ On the right the DRAM and MMS sources are controlled:
 | Name | PV | Description |
 | --- | --- | --- |
 | MMS Input | `:ADC:MMS_SOURCE_S` | Min/Max/Sum data can be sourced from before or after the compensation filter or after the fill pattern reject filter. |
-| MMS |  | Link to [Min Max Sum](mbf-Min-Max-Sum) screen for ADC. |
+| MMS |  | Link to [Min/Max/Sum](mbf-Min-Max-Sum) screen for ADC. |
 | Memory input | `:ADC:DRAM_SOURCE_S` | Data capture to memory can be sourced from before or after the compensation filter or after the fill pattern reject filter. |
 | Event | `:ADC:EVENT_LIMIT_S` | This should be set to a number in the range 0..1 to select the bunch motion threshold used to generate the ADC min/max event. This is generated whenever bunch motion exceeds the programmed limit and can be used to generate a trigger event. |
-| ADC min/max event | `:ADC:EVENT` | Indicates that a bunch min/max event as configured by `:ADC:EVENT_LIMIT_S` has been seen.  Note that this event is created as part of the [Min Max Sum](mbf-Min-Max-Sum) processing, so the MMS input `:MMS_SOURCE_S` will affect which events are seen. |
+| ADC min/max event | `:ADC:EVENT` | Indicates that a bunch min/max event as configured by `:ADC:EVENT_LIMIT_S` has been seen.  Note that this event is created as part of the [Min/Max/Sum](mbf-Min-Max-Sum) processing, so the MMS input `:MMS_SOURCE_S` will affect which events are seen. |
 
 ## Fill Pattern Rejection Filter
 
