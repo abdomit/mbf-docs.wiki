@@ -9,7 +9,7 @@ This shows a top level link to all LMBF or TMBF control screens:
 | Button | Page |
 | --- | --- |
 | Overview | [MBF Overview](mbf-MBF-Overview) |
-| ADC, DAC | [Min Max Sum](mbf-Min-Max-Sum) |
+| ADC, DAC | [Min/Max/Sum](mbf-Min-Max-Sum) |
 | Phase | [Bunch Phase](mbf-Bunch-Phase) (LMBF only) |
 | FIR | [Bunch by Bunch FIR](mbf-Bunch-by-Bunch-FIR) |
 | Tune PLL | [Tune PLL](mbf-Tune-PLL) |
