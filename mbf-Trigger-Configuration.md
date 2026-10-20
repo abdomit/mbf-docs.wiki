@@ -12,8 +12,8 @@ This section shows the seven possible trigger event sources and their current st
 | --- | --- | --- |
 | SOFT | `:TRG:SOFT:IN` | This is a software generated event which is triggered by processing `:TRG:SOFT_S` |
 | Soft event | `:TRG:SOFT_S` | This PV triggers the soft event `:TRG:SOFT:IN`.  The `.SCAN` field of this record can be set to arrange for regular pulsing of this event. |
-| EXT | `:TRG:EXT:IN` | This event is triggered by a rising edge on TTL input #1 of the digital I/O FMC card.  This is intended to be connected to the beam event trigger. |
-| PM | `:TRG:PM:IN` | This event is triggered by a rising edge on TTL input #2 of the digital I/O FMC card.  This is intended to be connected to the beam postmortem event. |
+| EXT | `:TRG:EXT:IN` | This event is triggered by a rising edge on TTL input \#1 of the digital I/O FMC card.  This is intended to be connected to the beam event trigger. |
+| PM | `:TRG:PM:IN` | This event is triggered by a rising edge on TTL input \#2 of the digital I/O FMC card.  This is intended to be connected to the beam postmortem event. |
 | ADC0, ADC1 | `:TRG:ADC0:IN, :TRG:ADC1:IN` | These events are generated when min/max ADC motion exceeds the configured limit. |
 |  | `$(axis):ADC:EVENT_LIMIT_S` | This is the configured limit used to generate the ADC trigger events. |
 | SEQ0, SEQ1 | `:TRG:SEQ0:IN, :TRG:SEQ1:IN` | These events are generated when the sequencer first enters the configured trigger state.  Note that the SEQ1 event is never generated in LMBF mode. |
@@ -28,7 +28,7 @@ Also the blanking input is shown and can be configured.  The blanking event is 
 
 | Title | PV | Description |
 | --- | --- | --- |
-| BLNK | `:TRG:BLNK:IN` | This event is triggered by a rising edge on TTL input #3 of the digital I/O FMC card.  This is designed to be connected to an event synchronous with the disturbance to beam position caused by injection.  |
+| BLNK | `:TRG:BLNK:IN` | This event is triggered by a rising edge on TTL input \#3 of the digital I/O FMC card.  This is designed to be connected to an event synchronous with the disturbance to beam position caused by injection.  |
 |  | `:TRG:BLANKING_S` | This configures the duration of the blanking window in turns.  The window starts immediately (within one turn) after the BLNK event is seen. |
 
 ## Shared Arming
