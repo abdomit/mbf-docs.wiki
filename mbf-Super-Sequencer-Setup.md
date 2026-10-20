@@ -1,6 +1,6 @@
 # Super Sequencer Setup
 
-
+![](images/ss.png)
 
 This screen shows the offsets current programmed into the super sequencer and shows how long each programme will take.  The following PVs are on this screen:
 
