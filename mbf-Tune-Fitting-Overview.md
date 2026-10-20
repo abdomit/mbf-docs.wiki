@@ -12,22 +12,57 @@ The tune fitting PVs are provided by the tune fitting IOC which is run separatel
 
 The measured tune and phase are shown at the top of this page together with a control for selecting the source of the fitted tune.
 
-| Title | PV | Description |
-| --- | --- | --- |
-| Tune | `:TUNE:TUNE` | Measured tune based on centre peak position or the maximum power, depending on `:TUNE:SELECT_S`. |
-| Phase | `:TUNE:PHASE` | Measured tune phase. |
-| Select tune | `:TUNE:SELECT_S` | Selects whether `:TUNE:TUNE` reflects the value of `:TUNE:CENTRE:TUNE` based on fitting the tune model, or aSelects one of the following sources for the value of `:TUNE:TUNE`:SettingSource PVDescriptionFitted`:TUNE:CENTRE:TUNE`Normal default: use tune computed from model fit to tune sweep.Maximum`:TUNE:ATMAX`Fall-back setting for use when tune fitting is failing: use position of maximum power for reported tune value.Tune PLL`:PLL:NCO:TUNE`If this is selected the frequency measured by [Tune PLL](mbf-Tune-PLL) is reported as the system tune. |
-| Setting | Source PV | Description |
+<table>
+<tr>
+<th>Title</th>
+<th>PV</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Tune</td>
+<td>
+
+`:TUNE:TUNE`
+</td>
+<td>
+
+Measured tune based on centre peak position or the maximum power, depending on `:TUNE:SELECT_S`.
+</td>
+</tr>
+<tr>
+<td>Phase</td>
+<td>
+
+`:TUNE:PHASE`
+</td>
+<td>Measured tune phase.</td>
+</tr>
+<tr>
+<td>Select tune</td>
+<td>
+
+`:TUNE:SELECT_S`
+</td>
+<td>
+
+Selects one of the following sources for the value of `:TUNE:TUNE`:
+
+| **Setting** | **Source PV** | **Description** |
+|-------------|---------------|-----------------|
 | Fitted | `:TUNE:CENTRE:TUNE` | Normal default: use tune computed from model fit to tune sweep. |
 | Maximum | `:TUNE:ATMAX` | Fall-back setting for use when tune fitting is failing: use position of maximum power for reported tune value. |
 | Tune PLL | `:PLL:NCO:TUNE` | If this is selected the frequency measured by [Tune PLL](mbf-Tune-PLL) is reported as the system tune. |
+
+</td>
+</tr>
+</table>
 
 ## Tune Fit
 
 The measured and modelled tune and phase are shown at the top of this section.  In the middle parameters of the three largest peaks (with the largest in the centre, taken to be the tune measurement) are shown, and at the bottom the differences in tune parameters and other inferred information is shown.  All PVs are prefixed with `$(tune_prefix``)`, the peaks are prefixed with `$(side)` which is `:LEFT`, `:CENTRE`, `:RIGHT` as appropriate, and the differences are prefixed with `:LEFT` or `:RIGHT`.
 
 | Title | PV | Description |
-| --- | --- | --- |
+|-------|----|-------------|
 | Valid | `:TUNE:$(side):VALID` | "Ok" if this peak was successfully fitted, "Invalid" otherwise.  If invalid then all other fields will return nan as value. |
 | Tune | `:TUNE:$(side):TUNE` | Centre frequency of this peak. |
 | Phase | `:TUNE:$(side):PHASE` | Phase of this peak. |
@@ -45,3 +80,4 @@ The measured and modelled tune and phase are shown at the top of this section. 
 | Fit length | `:TUNE:FIT_LENGTH` | This records how many samples were used for the tune fit. |
 | Fit time | `:TUNE:FIT_TIME` | Records how long this fit took to compute. |
 | Tune at max power | `:TUNE:ATMAX` | This implements a simple fall-back tune fitting algorithm that should not fail: the frequency at maximum power is recorded here. |
+
