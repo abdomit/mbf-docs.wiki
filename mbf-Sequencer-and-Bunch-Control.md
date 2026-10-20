@@ -6,7 +6,7 @@ This screen is used to control the sequencer and the associated bunch configurat
 
 ## Sequencer
 
-This view of the sequencer shows the configuration for state #1.  For a complete view of the sequencer see [Sequencer Setup](mbf-Sequencer-Setup), where all 7 states can be configured and the behaviour of each field is described.
+This view of the sequencer shows the configuration for state \#1.  For a complete view of the sequencer see [Sequencer Setup](mbf-Sequencer-Setup), where all 7 states can be configured and the behaviour of each field is described.
 
 ## Bunch Bank
 
@@ -20,7 +20,7 @@ This section shows a summary of the setup of each of the four available bunch co
 For each monitored waveform the status report shows one of three things depending on whether individual bunches are have different configurations:
 
 - If all bunches have the same configuration, a summary of that configuration is shown, eg "Sweep"
-- If one bunch is different, but all the others are the same then the common configuration is shown followed by the unique configuration and bunch position, for example "FIR (Sw+FIR @100)" indicates a DAC output configuration with feedback on all bunches, and sequencer sweep on bunch 100 only.
+- If one bunch is different, but all the others are the same then the common configuration is shown followed by the unique configuration and bunch position, for example "FIR (Sw+FIR \@100)" indicates a DAC output configuration with feedback on all bunches, and sequencer sweep on bunch 100 only.
 - Otherwise the phrase "Mixed FIR", "Mixed outputs", "Mixed gains" is shown as appropriate.
 
 Below the bank selection are three PVs that help with copying bank configurations:
@@ -40,4 +40,4 @@ This allows the two fixed frequency oscillators to be controlled.  The followin
 | Frequency | `:FREQ_S` | The NCO frequency can be set to any value in units of cycles per machine revolution. |
 | Gain | `:GAIN_DB_S` | This shows the configured output gain in dB with 0dB representing full scale DAC output.  Clicking on this will bring up the [NCO Gain Configuration](mbf-NCO-Gain-Configuration) where the gain can be adjusted. |
 | Enable | `:ENABLE_S` | This must be set to "On" for NCO output to be generated. |
-| Track PLL | `:TUNE_PLL_S` | If this is set to "Follow" then the generated frequency will be adjusted by the :PLL:NCO:OFFSET as managed on the [Tune PLL](mbf-Tune-PLL) screen. |
+| Track PLL | `:TUNE_PLL_S` | If this is set to "Follow" then the generated frequency will be adjusted by the `:PLL:NCO:OFFSET` as managed on the [Tune PLL](mbf-Tune-PLL) screen. |
