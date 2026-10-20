@@ -50,13 +50,13 @@ The readback PVs show the current measurements from the detector, all updating a
 
 | Name | PV | Description |
 | --- | --- | --- |
-| I, Q | `:PLL:FILT:I``:PLL:FILT:Q` | Detector readbacks in I and Q components.  To regard the response as a complex number, compute . |
+| I, Q | `:PLL:FILT:I``:PLL:FILT:Q` | Detector readbacks in I and Q components.  To regard the response as a complex number, compute $r = I + i\times Q$. |
 | Magnitude | `:PLL:FILT:MAG``:PLL:FILT:MAG_DB` | Magnitude of the detector response and converted to dB, relative to overflow at magnitude = 1.0. |
 | Phase | `:PLL:FILT:PHASE` | Phase of the detector response. |
 | Debug |  | Links to the [Tune PLL Debug](mbf-Tune-PLL-Debug) for a detailed view of the detector response. |
 |  | `:PLL:DEBUG:ENABLE_S` | This PV indicates whether the debug readbacks are enabled.  This readback is normally not required, and the extra processing load can usefully be avoided by leaving this disabled when not required. |
-| Mag rel std | `:PLL:DEBUG:RSTD_ABS, :PLL:DEBUG:RSTD_ABS_DB` | "Magnitude relative standard deviation".  This pair of fields and "IQ rel std" below are an attempt to capture the quality of signal and lock as a single number.  This number should be small if there is a strong detector signal, but is not affected by the quality of the lock.  Given a debug IQ waveform  the relative standard deviation here is calculated as:\\frac{\\text{std}(\|\\vec{z}\|)}{\\langle\| \\vec{z}\|\\rangle}The `:RSTD_ABS_DB`  is simply . |
-| IQ rel std | `:PLL:DEBUG:RSTD, :PLL:DEBUG:RSTD_DB` | "IQ relative standard deviation".  This is intended to capture the quality of the PLL lock as a single number: this number should be small if there is little deviation in angle.  Give waveform  this is calculated as:\\frac{\\text{std}(\\vec{z})}{\|\\langle \\vec{z}\\rangle\|}Again, `:RSTD_DB`  is simply . |
+| Mag rel std | `:PLL:DEBUG:RSTD_ABS, :PLL:DEBUG:RSTD_ABS_DB` | "Magnitude relative standard deviation".  This pair of fields and "IQ rel std" below are an attempt to capture the quality of signal and lock as a single number.  This number should be small if there is a strong detector signal, but is not affected by the quality of the lock.  Given a debug IQ waveform $\vec{z}$ the relative standard deviation here is calculated as: $\dfrac{\text{std}(\vert \vec{z} \vert)}{\langle \vert \vec{z} \vert \rangle}$<br><br>The `:RSTD_ABS_DB`  is simply $20\ \log_{10}(\text{RSTD\\\_ABS})$. |
+| IQ rel std | `:PLL:DEBUG:RSTD, :PLL:DEBUG:RSTD_DB` | "IQ relative standard deviation".  This is intended to capture the quality of the PLL lock as a single number: this number should be small if there is little deviation in angle.  Give waveform $\vec{z}$ this is calculated as: $\dfrac{\text{std}(\vec{z})}{\vert \langle \vec{z}\rangle \vert}$<br><br>Again, `:RSTD_DB`  is simply $20\ \log_{10}(\text{RSTD})$. |
 
 ## Status
 
