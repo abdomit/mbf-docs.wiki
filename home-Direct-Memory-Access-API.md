@@ -191,7 +191,7 @@ The format of returned data depends on the selected options.  The following blo
 | `S` | 32 | $K_S = 2^{-32}$ |
 | `SL` | 64 | $K_S = 2^{-48}$ |
 
-The sweep frequency is recorded in units of $K_S$ revolutions per bunch, such that the frequency in tunes is obtained by multiplying by the number of bunches in the machine.  In other words, given a frequency reading of $s$ as an integer, the corresponding tune frequency is $K_S s N_\text{turn}$ and the frequency in Hertz is $K_S s f_{\text{rf}}$ where $N_\text{turn}$ is the number of bunches per machine revolution and $f_\text{rf}$ is the machine RF frequency in Hertz.
+The sweep frequency is recorded in units of $K_S$ revolutions per bunch, such that the frequency in tunes is obtained by multiplying by the number of bunches in the machine.  In other words, given a frequency reading of $s$ as an integer, the corresponding tune frequency is $K_S\ s\ N_\text{turn}$ and the frequency in Hertz is $K_S\ s\ f_{\text{rf}}$ where $N_\text{turn}$ is the number of bunches per machine revolution and $f_\text{rf}$ is the machine RF frequency in Hertz.
 
 5. Timebase, if option `T` selected.  This is a sequence of `N` 32-bit integers recording the start time of each sample in units of machine turns.
 
@@ -210,7 +210,7 @@ The sweep frequency is recorded in units of $K_S$ revolutions per bunch, such th
 
 As noted above, the detector data is not corrected for phase advance.  To do this correction, the following conversion is recommended:
 
-- Read compensation delay from field 2 (bytes 2-3) in header, call this `d` bunches.
-- Capture raw detector data as a sequence of I,Q pairs and convert to complex numbers $z_t = 2^{-31}(\text{I}_t + i\text{Q}_t)$ (here we have scaled to maximum range of $\pm1$).
+- Read compensation delay from field 2 (bytes 2-3) in header, call this $`d`$ bunches.
+- Capture raw detector data as a sequence of I,Q pairs and convert to complex numbers $z_t = 2^{-31}(\text{I}_t + i\text{Q}_t)$ (here we have scaled to maximum range of ±1).
 - Capture raw frequency scale $s_t$ and scale to $f_t = K_S s_t$.
-- Compute corrected data as $c_t = \exp(-2 i \pi d f_t) z_t$.
+- Compute corrected data as $c_t = \exp(-2 i \pi\ d\ f_t) z_t$.
