@@ -11,7 +11,7 @@ The following graphs are shown on this screen.  Each PV name is prefixed with 
 | Min/Max | `:MMS:MIN, :MMS:MAX` | Shows minimum and maximum value for each bunch over the sample period (configurable by setting `:MMS:SCAN_S.SCAN` and measured by `:MMS:TURNS`). |
 | Difference | `:MMS:DELTA` | Shows the difference `MAX-MIN`.  This is the most direct measurement of bunch motion. |
 | Mean | `:MMS:MEAN` | Shows the average bunch position over the sample period. |
-| Standard Deviation | `:MMS:STD` | Shows the standard deviation of the bunch motion over the sample period.  This is a slightly more sophisticated measurement of bunch motion than `:MMS:DELTA`, which does not show outliers.Overlaid on this graph we have the following three curves.  These all update at a slower interval, typically configured for every 60s, and are designed for long term archival. |
+| Standard Deviation | `:MMS:STD` | Shows the standard deviation of the bunch motion over the sample period.  This is a slightly more sophisticated measurement of bunch motion than `:MMS:DELTA`, which does not show outliers.<br><br>Overlaid on this graph we have the following three curves.  These all update at a slower interval, typically configured for every 60s, and are designed for long term archival. |
 |  | `:MMS:STD_MEAN_WF` | Mean value of `:MMS:STD` over the last archival interval.  So long as `:MMS:MEAN` does not move this is reasonably close to the overall standard deviation over the archival interval. |
 |  | `:MMS:STD_MIN_WF, :MMS:STD_MAX_WF` | Minimum and maximum value of `:MMS:STD` over the last archival interval. |
 

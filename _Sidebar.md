@@ -25,7 +25,7 @@
   - [Fast Memory Capture](mbf-Fast-Memory-Capture)
   - [MBF Overview](mbf-MBF-Overview)
   - [MBF System View](mbf-MBF-System-View)
-  - [Min Max Sum](mbf-Min-Max-Sum)
+  - [Min/Max/Sum](mbf-Min-Max-Sum)
   - [Sequencer and Bunch Control](mbf-Sequencer-and-Bunch-Control)
   - [Sequencer Setup](mbf-Sequencer-Setup)
   - [Super Sequencer Setup](mbf-Super-Sequencer-Setup)
