@@ -20,7 +20,7 @@ These controls repeat what is shown in the Sources group on the [Bunch Bank Cont
 
 | Name | PV | Description |
 | --- | --- | --- |
-| Absolute Bunch Gains (dB) | `:GAIN_DB` | This shows the absolute value of the selected gain as a gain in dB, computed as  where  is the selected bunch gain. |
+| Absolute Bunch Gains (dB) | `:GAIN_DB` | This shows the absolute value of the selected gain as a gain in dB, computed as $20\ \log_{10}\vert x \vert$ where $`x`$ is the selected bunch gain. |
 | Bunch Gains | `:GAIN_S` | This shows the gain for each bunch.  This PV can be written to set the gains. |
 |  | `:GAIN_SELECT_S` | This determines the value which will be written to the selected bunches when the "Set gain" button is pressed. |
 | Set gain | `:SET_GAIN_S` | Updates the selected bunches with the gain set in `:GAIN_SELECT_S`. |
