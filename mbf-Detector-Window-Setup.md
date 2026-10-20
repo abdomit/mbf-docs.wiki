@@ -7,4 +7,4 @@ If the detector window (PV `:SEQ:n:ENWIN_S`) is set to "Windowed" then the wind
 | Title | PV | Description |
 | --- | --- | --- |
 | Window | `:SEQ:WINDOW_S` | This is the window to apply to incoming data for managing spectral leakage.  This PV can be written if a custom window is required.  Valid values are in the range -1..1. |
-| Reset | `:SEQ:RESET_WIN_S` | Processing this PV will reset the window to its default state, which is 0.54 + 0.46\, cos(f) for f in the range -\pi..\pi.  This is known as the Hamming window. |
+| Reset | `:SEQ:RESET_WIN_S` | Processing this PV will reset the window to its default state, which is $0.54 + 0.46\ \cos (f)$ for $`f`$ in the range $-\pi$ .. $\pi$.  This is known as the Hamming window. |
