@@ -34,8 +34,8 @@ This was due to a short circuit between one leg of the LED and the grounded meta
 
 To avoid this it is therefore advised to cut all the components' legs as short as possible.
 
-![](images/Install_08.jpg)
+![](images/Install_07.jpg)
 
 And add an insulating rubber tape on the two FMC cards to avoid short-circuits.
 
-![](images/Install_09.jpg)
+![](images/Install_08.jpg)
