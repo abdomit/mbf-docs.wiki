@@ -8,11 +8,11 @@ See [Direct Memory Access API](home-Direct-Memory-Access-API) for details on how
 
 The pages below are linked from the appropriate MBF control screens:
 
-- [ADC Setup (version 1.3)](mbf13-ADC-Setup-(version-1.3))
-- [Bunch Bank Control (Version 1.3)](mbf13-Bunch-Bank-Control-(Version-1.3))
-- [DAC Setup (Version 1.3)](mbf13-DAC-Setup-(Version-1.3))
-- [Fast Memory Capture (version 1.3)](mbf13-Fast-Memory-Capture-(version-1.3))
-- [Sequencer and Bunch Control (version 1.3)](mbf13-Sequencer-and-Bunch-Control-(version-1.3))
+- [ADC Setup (version 1.3)](mbf13-ADC-Setup)
+- [Bunch Bank Control (Version 1.3)](mbf13-Bunch-Bank-Control)
+- [DAC Setup (Version 1.3)](mbf13-DAC-Setup)
+- [Fast Memory Capture (version 1.3)](mbf13-Fast-Memory-Capture)
+- [Sequencer and Bunch Control (version 1.3)](mbf13-Sequencer-and-Bunch-Control)
 
 The figure below shows an overview of the overall processing chain in MBF.
 

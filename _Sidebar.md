@@ -51,11 +51,11 @@
 - [Published MBF and TMBF Talks and Papers](home-Published-MBF-and-TMBF-Talks-and-Papers)
 
 
-- [Help Pages for Multi Bunch Feedback (version 1.3)](home-Help-Pages-for-Multi-Bunch-Feedback-(version-1.3))
-  - [ADC Setup (version 1.3)](mbf13-ADC-Setup-(version-1.3))
-  - [Bunch Bank Control (Version 1.3)](mbf13-Bunch-Bank-Control-(Version-1.3))
-  - [DAC Setup (Version 1.3)](mbf13-DAC-Setup-(Version-1.3))
-  - [Fast Memory Capture (version 1.3)](mbf13-Fast-Memory-Capture-(version-1.3))
-  - [Sequencer and Bunch Control (version 1.3)](mbf13-Sequencer-and-Bunch-Control-(version-1.3))
+- [Help Pages for Multi Bunch Feedback (version 1.3)](home-Help-Pages-for-Multi-Bunch-Feedback-version-1.3)
+  - [ADC Setup (version 1.3)](mbf13-ADC-Setup)
+  - [Bunch Bank Control (Version 1.3)](mbf13-Bunch-Bank-Control)
+  - [DAC Setup (Version 1.3)](mbf13-DAC-Setup)
+  - [Fast Memory Capture (version 1.3)](mbf13-Fast-Memory-Capture)
+  - [Sequencer and Bunch Control (version 1.3)](mbf13-Sequencer-and-Bunch-Control)
 
 - [Guide to MBF Signal Processing](home-Guide-to-MBF-Signal-Processing)

@@ -25,9 +25,9 @@ The ADC and DAC sources can be selected, and their control PVs are copied here:
 
 | Title | PV | Description |
 | --- | --- | --- |
-| ADC X, ADC Y | `:ADC:DRAM_SOURCE_S` | Source of ADC data, configured on [ADC Setup (version 1.3)](mbf13-ADC-Setup-(version-1.3)) page. |
-| Fill reject length | `:ADC:REJECT_COUNT_S` | Length of fill reject filter, configured on [ADC Setup (version 1.3)](mbf13-ADC-Setup-(version-1.3)) page. |
-| DAC X, DAC Y | `:DAC:DRAM_SOURCE_S` | Source of DAC data, configured on [DAC Setup (Version 1.3)](mbf13-DAC-Setup-(Version-1.3)) page. |
+| ADC X, ADC Y | `:ADC:DRAM_SOURCE_S` | Source of ADC data, configured on [ADC Setup (version 1.3)](mbf13-ADC-Setup) page. |
+| Fill reject length | `:ADC:REJECT_COUNT_S` | Length of fill reject filter, configured on [ADC Setup (version 1.3)](mbf13-ADC-Setup) page. |
+| DAC X, DAC Y | `:DAC:DRAM_SOURCE_S` | Source of DAC data, configured on [DAC Setup (Version 1.3)](mbf13-DAC-Setup) page. |
 
 The dynamic range of the FIR filter is much higher than will fit into the 16-bit capture memory, so the gain for captured FIR can be managed:
 
