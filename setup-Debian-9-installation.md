@@ -70,10 +70,10 @@ At this moment you should be able to start your system.
 
 However, you may want to change serial port's speed now to 115200 bauds in order to have the same speed on every serial port on the µTCA crate.
 
-Enter the BIOS, go in Advanced → Serial Port Console Redirection, and change Bits per second to 115200.
+Enter the BIOS, go in `Advanced` → `COM0 Console Redirection Settings`, and change `Bits per second` to 115200.
 
 ![](images/04-Advanced_serial_settings.PNG)
 
-Be careful that you have to change the console option accordingly in GRUB's boot entries.  You will have also to change GRUB's configuration in order to see its prompt menu at startup with this new speed (I don't remember our to do this unfortunately).
+Be careful that you have to change the console option accordingly in GRUB's boot entries.  You will have also to change GRUB's configuration in order to see its prompt menu at startup with this new speed (I don't remember how to do this unfortunately).
 
 Finally you can remove PXE boot in the boot priorities.
