@@ -59,7 +59,7 @@ Open Hardware
 
 ## Populating the crate
 
-- The two FMC cards must be placed in the AMC 525 carrier in the correct slots, with the Digital I/O card in slot 0 and the FMC 500 in slot 1 (more details and pictures in [this section](setup-Hardware-preparation-\(detailed,-with-pictures\))).  See the image below to verify the correct configuration:
+- The two FMC cards must be placed in the AMC 525 carrier in the correct slots, with the Digital I/O card in slot 0 and the FMC 500 in slot 1 (more details and pictures in [this section](setup-Hardware-preparation-detailed)).  See the image below to verify the correct configuration:
 
 ![](images/IMG_1151.JPG)
 

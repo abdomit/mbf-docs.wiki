@@ -1,10 +1,10 @@
-- [Home](Home)
+- [Home](home)
 
 
 - [Bringing up MBF](home-Bringing-up-MBF)
   - [Configuring the crate for PCIe x8](setup-Configuring-the-crate-for-PCIe-x8)
   - [Debian 9 installation](setup-Debian-9-installation)
-  - [Hardware preparation (detailed, with pictures)](setup-Hardware-preparation-(detailed,-with-pictures))
+  - [Hardware preparation (detailed, with pictures)](setup-Hardware-preparation-detailed)
   - [Setting up EDM](setup-Setting-up-EDM)
 
 - [Direct Memory Access API](home-Direct-Memory-Access-API)
