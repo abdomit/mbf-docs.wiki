@@ -4,7 +4,7 @@ Getting EDM working can be a bit of a headache.  Two approaches are possible: b
 
 ## Portable EDM
 
-[`📥 portable_edm.tgz`](images/portable_edm.tgz)
+[`📥 portable_edm.tgz`](files/portable_edm.tgz)
 
 Download the file above and untar to a sensible location.  This package is intended to be as self contained as possible and with luck will run on any compatible linux system.  Simply ensure that the enclosed `edm` script is on the path and run.
 
@@ -41,7 +41,7 @@ make -C extensions
 
 The extensions.tgz file is attached below:
 
-[`📥 extensions.tgz`](images/extensions.tgz)
+[`📥 extensions.tgz`](files/extensions.tgz)
 
 ## Coping with error "No realize class procedure defined"
 

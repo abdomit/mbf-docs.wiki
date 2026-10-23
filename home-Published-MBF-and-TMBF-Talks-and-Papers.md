@@ -10,9 +10,9 @@ The following papers specifically cover MBF running on MicroTCA and developed si
 
 Michael Abbott, Guenther Rehm
 
-[`📥 WECO03.pdf`](images/WECO03.pdf)
+[`📥 WECO03.pdf`](files/WECO03.pdf)
 
-[`📥 WECO03_talk.pdf`](images/WECO03_talk.pdf)
+[`📥 WECO03_talk.pdf`](files/WECO03_talk.pdf)
 
 DOI link: <https://doi.org/10.18429/JACoW-IBIC2019-WECO03>
 
@@ -22,7 +22,7 @@ DOI link: <https://doi.org/10.18429/JACoW-IBIC2019-WECO03>
 
 Michael Abbott, Guenther Rehm
 
-[`📥 DEELS2019.pdf`](images/DEELS2019.pdf)
+[`📥 DEELS2019.pdf`](files/DEELS2019.pdf)
 
 Linked [here](https://indico.cern.ch/event/789811/contributions/3429604/).
 
@@ -32,7 +32,7 @@ Linked [here](https://indico.cern.ch/event/789811/contributions/3429604/).
 
 Michael Abbott
 
-[`📥 DEELS2018.pdf`](images/DEELS2018.pdf)
+[`📥 DEELS2018.pdf`](files/DEELS2018.pdf)
 
 Linked [here](https://indico.cern.ch/event/690828/contributions/2954001/).
 
@@ -42,9 +42,9 @@ Linked [here](https://indico.cern.ch/event/690828/contributions/2954001/).
 
 Michael Abbott, Guenther Rehm, Isa Uzun
 
-[`📥 THPHA115.pdf`](images/THPHA115.pdf)
+[`📥 THPHA115.pdf`](files/THPHA115.pdf)
 
-[`📥 THPHA115_poster.pdf`](images/THPHA115_poster.pdf)
+[`📥 THPHA115_poster.pdf`](files/THPHA115_poster.pdf)
 
 DOI link: <https://doi.org/10.18429/JACoW-ICALEPCS2017-THPHA115>
 
@@ -54,7 +54,7 @@ DOI link: <https://doi.org/10.18429/JACoW-ICALEPCS2017-THPHA115>
 
 Alun Morgan, Michael Abbott, Guenther Rehm
 
-[`📥 tupik114.pdf`](images/tupik114.pdf)
+[`📥 tupik114.pdf`](files/tupik114.pdf)
 
 DOI link: <https://doi.org/10.18429/JACoW-IPAC2017-TUPIK114>
 
@@ -62,7 +62,7 @@ DOI link: <https://doi.org/10.18429/JACoW-IPAC2017-TUPIK114>
 
 E Koukovini-Platia, Ricardo Bartolini, Alun Morgan, Guenther Rehm
 
-[`📥 thpva029.pdf`](images/thpva029.pdf)
+[`📥 thpva029.pdf`](files/thpva029.pdf)
 
 DOI link: <https://doi.org/10.18429/JACoW-IPAC2017-THPVA029>
 
@@ -70,7 +70,7 @@ DOI link: <https://doi.org/10.18429/JACoW-IPAC2017-THPVA029>
 
 R. Bartolini, R. Fielder, E. Koukovini-Platia, G. Rehm
 
-[`📥 thpva028.pdf`](images/thpva028.pdf)
+[`📥 thpva028.pdf`](files/thpva028.pdf)
 
 Link: <http://accelconf.web.cern.ch/AccelConf/ipac2017/papers/thpva028.pdf>
 
@@ -80,7 +80,7 @@ Link: <http://accelconf.web.cern.ch/AccelConf/ipac2017/papers/thpva028.pdf>
 
 Guenther Rehm, Michael Abbott, Alun Morgan
 
-[`📥 tucl03.pdf`](images/tucl03.pdf)
+[`📥 tucl03.pdf`](files/tucl03.pdf)
 
 DOI link: <https://doi.org/10.18429/JACoW-IBIC2016-TUCL03>
 
@@ -90,7 +90,7 @@ DOI link: <https://doi.org/10.18429/JACoW-IBIC2016-TUCL03>
 
 Guenther Rehm
 
-[`📥 Libera_workshop_TMBF_Ideas.pdf`](images/Libera_workshop_TMBF_Ideas.pdf)
+[`📥 Libera_workshop_TMBF_Ideas.pdf`](files/Libera_workshop_TMBF_Ideas.pdf)
 
 # TMBF Papers
 
@@ -102,9 +102,9 @@ The following papers cover the Diamond implementation of TMBF on the Libera bunc
 
 Michael Abbott, Guenther Rehm, Isa Uzun
 
-[`📥 MOPGF097.pdf`](images/MOPGF097.pdf)
+[`📥 MOPGF097.pdf`](files/MOPGF097.pdf)
 
-[`📥 MOPGF097_poster.pdf`](images/MOPGF097_poster.pdf)
+[`📥 MOPGF097_poster.pdf`](files/MOPGF097_poster.pdf)
 
 DOI link: <https://doi.org/10.18429/JACoW-ICALEPCS2015-MOPGF097>
 
@@ -114,9 +114,9 @@ DOI link: <https://doi.org/10.18429/JACoW-ICALEPCS2015-MOPGF097>
 
 Angel Olmos, U Iriso, J Moldes, F Perez, Michael Abbott, Guenther Rehm, Isa Uzun
 
-[`📥 tupb046.pdf`](images/tupb046.pdf)
+[`📥 tupb046.pdf`](files/tupb046.pdf)
 
-[`📥 TUPB046_poster.pdf`](images/TUPB046_poster.pdf)
+[`📥 TUPB046_poster.pdf`](files/TUPB046_poster.pdf)
 
 DOI link: <https://doi.org/10.18429/JACoW-IBIC2015-TUPB046>
 
@@ -126,9 +126,9 @@ DOI link: <https://doi.org/10.18429/JACoW-IBIC2015-TUPB046>
 
 Guenther Rehm, Michael Abbott, Alun Morgan
 
-[`📥 WEPD24.pdf`](images/WEPD24.pdf)
+[`📥 WEPD24.pdf`](files/WEPD24.pdf)
 
-[`📥 WEPD24_poster.pdf`](images/WEPD24_poster.pdf)
+[`📥 WEPD24_poster.pdf`](files/WEPD24_poster.pdf)
 
 Link: <http://accelconf.web.cern.ch/AccelConf/IBIC2014/papers/wepd24.pdf>
 
@@ -138,7 +138,7 @@ Link: <http://accelconf.web.cern.ch/AccelConf/IBIC2014/papers/wepd24.pdf>
 
 Michael Abbott
 
-[`📥 dls2014.pdf`](images/dls2014.pdf)
+[`📥 dls2014.pdf`](files/dls2014.pdf)
 
 Internal technical seminar.
 
@@ -148,7 +148,7 @@ Internal technical seminar.
 
 Michael Abbott
 
-[`📥 itech2014.dls.pdf`](images/itech2014.dls.pdf)
+[`📥 itech2014.dls.pdf`](files/itech2014.dls.pdf)
 
 ## IBIC 2013
 
@@ -156,9 +156,9 @@ Michael Abbott
 
 Michael Abbott, Guenther Rehm, Isa Uzun
 
-[`📥 WEPC10.pdf`](images/WEPC10.pdf)
+[`📥 WEPC10.pdf`](files/WEPC10.pdf)
 
-[`📥 WEPC10_poster.pdf`](images/WEPC10_poster.pdf)
+[`📥 WEPC10_poster.pdf`](files/WEPC10_poster.pdf)
 
 Paper link: <https://proceedings.jacow.org/IBIC2013/papers/wepc10.pdf>
 
@@ -170,9 +170,9 @@ Poster link: <https://proceedings.jacow.org/IBIC2013/posters/wepc10_poster.pdf>
 
 Isa Uzun, Michael Abbott, Mark Heron, Alun Morgan, Guenther Rehm
 
-[`📥 mopks027.pdf`](images/mopks027.pdf)
+[`📥 mopks027.pdf`](files/mopks027.pdf)
 
-[`📥 mopks027_poster.pdf`](images/mopks027_poster.pdf)
+[`📥 mopks027_poster.pdf`](files/mopks027_poster.pdf)
 
 ## ICFPLAA 2010
 
@@ -180,7 +180,7 @@ Isa Uzun, Michael Abbott, Mark Heron, Alun Morgan, Guenther Rehm
 
 Isa Uzun, Mark Heron, Alun Morgan, Guenther Rehm
 
-[`📥 05694026.pdf`](images/05694026.pdf)
+[`📥 05694026.pdf`](files/05694026.pdf)
 
 DOI link: <https://doi.org/10.1109/fpl.2010.11>
 
@@ -190,7 +190,7 @@ DOI link: <https://doi.org/10.1109/fpl.2010.11>
 
 Alun Morgan, Guenther Rehm, Isa Uzun
 
-[`📥 thpc126.pdf`](images/thpc126.pdf)
+[`📥 thpc126.pdf`](files/thpc126.pdf)
 
 Paper link: <http://accelconf.web.cern.ch/AccelConf/e08/papers/thpc126.pdf>
 
@@ -200,5 +200,5 @@ Paper link: <http://accelconf.web.cern.ch/AccelConf/e08/papers/thpc126.pdf>
 
 Alun Morgan, Guenther Rehm, Isa Uzun
 
-[`📥 wepb28.pdf`](images/wepb28.pdf)
+[`📥 wepb28.pdf`](files/wepb28.pdf)
 
